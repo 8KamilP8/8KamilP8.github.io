@@ -74,6 +74,78 @@ input[b-uzhyhexodo]::-webkit-inner-spin-button {
 input[type=number][b-uzhyhexodo] {
   -moz-appearance: textfield;
 }
+/* /Components/Eldorado/EldoradoMap.razor.rz.scp.css */
+.map-viewport[b-62gd0d5aec] {
+  max-width: 100%;
+  overflow: auto;
+  margin-top: 2rem;
+}
+
+.map-svg[b-62gd0d5aec] {
+  display: block;
+  max-width: none;
+}
+
+.temple-marker[b-62gd0d5aec] {
+  pointer-events: none;
+}
+
+.fog-marker[b-62gd0d5aec] {
+  pointer-events: none;
+}
+/* /Components/Eldorado/EldoradoTileText.razor.rz.scp.css */
+.tile-indicators[b-o4w4ebif7c] {
+  pointer-events: none;
+}
+
+.tile-indicators text[b-o4w4ebif7c] {
+  fill: #8b0000;
+  stroke: #000000;
+  stroke-linejoin: round;
+  stroke-width: 2px;
+  paint-order: stroke;
+  font-weight: 700;
+}
+
+.rotation-icon[b-o4w4ebif7c] {
+  font-size: 22px;
+}
+
+.rotation-count[b-o4w4ebif7c] {
+  font-size: 22px;
+}
+
+.coin-icon-ring[b-o4w4ebif7c],
+.coin-icon-inner-ring[b-o4w4ebif7c] {
+  fill: #becbd860;
+  stroke: #000000;
+}
+
+.coin-icon-ring[b-o4w4ebif7c] {
+  stroke-width: 1.5px;
+}
+
+.coin-icon-inner-ring[b-o4w4ebif7c] {
+  fill: none;
+  stroke-width: 0.75px;
+}
+
+.coin-side-letter[b-o4w4ebif7c] {
+  font-size: 11px;
+}
+
+.coin-side-number[b-o4w4ebif7c] {
+  font-size: 22px;
+}
+
+.deck-number[b-o4w4ebif7c] {
+  font-size: 22px;
+}
+
+.start-indicator[b-o4w4ebif7c] {
+  font-size: 14px;
+  letter-spacing: 0.5px;
+}
 /* /Components/FoodChain/FoodChainBoardTile.razor.rz.scp.css */
 .square[b-nak557kq65] {
   width: clamp(56px, 18vw, 96px);
@@ -90,7 +162,6 @@ input[type=number][b-uzhyhexodo] {
   padding: clamp(4px, 1vw, 8px);
 }
 
-/* Rotation icon */
 .rotate-icon[b-nak557kq65] {
   font-size: clamp(14px, 4vw, 22px);
   line-height: 1;
@@ -98,7 +169,6 @@ input[type=number][b-uzhyhexodo] {
   user-select: none;
 }
 
-/* Tile content */
 .square-content[b-nak557kq65] {
   font-size: clamp(10px, 3vw, 14px);
   text-align: center;
@@ -384,6 +454,62 @@ main[b-aagv2o3w1x] {
 .map9[b-6wjb0n5x77] {
   bottom: 10%;
   right: 4%;
+}
+/* /Pages/ElDorado.razor.rz.scp.css */
+.map-element[b-7be0x3kysa] {
+    
+}
+
+.setup-controls[b-7be0x3kysa] {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.setup-controls label[b-7be0x3kysa] {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.25rem;
+}
+
+.generated-map[b-7be0x3kysa] {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.generated-map > button[b-7be0x3kysa] {
+    align-self: flex-start;
+}
+
+.number-input[b-7be0x3kysa] {
+    background-color: #29201a;
+    color: white;
+    border: none;
+    outline: none;
+    align-items: center;
+    box-sizing: border-box;
+    position: relative;
+    border: 1px solid transparent;
+    border-radius: 12px;
+    text-align: center;
+    overflow: hidden;
+    background: #3D3D3D;
+    padding: 9px;
+    cursor: text;
+    width: 32px;
+}
+
+.number-input[b-7be0x3kysa]::-webkit-outer-spin-button,
+.number-input[b-7be0x3kysa]::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+.number-input[type=number][b-7be0x3kysa] {
+    -moz-appearance: textfield;
 }
 /* /Pages/FoodChain.razor.rz.scp.css */
 .container[b-yy7ic7it70] {
