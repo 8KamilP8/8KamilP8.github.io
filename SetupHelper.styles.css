@@ -142,6 +142,58 @@ input[type=number][b-uzhyhexodo] {
   font-size: 14px;
   letter-spacing: 0.5px;
 }
+/* /Components/Eldorado/MapLegend.razor.rz.scp.css */
+.map-legend[b-wzqbe5p1ly] {
+    position: absolute;
+    top: 0.5rem;
+    left: 0.5rem;
+    max-width: min(20rem, calc(100% - 1rem));
+    max-height: calc(100% - 1rem);
+    overflow-y: auto;
+    color: #ddd;
+    background-color: #262626ee;
+    border: 1px solid #3d3d3d;
+    border-radius: 8px;
+}
+
+summary[b-wzqbe5p1ly] {
+    padding: 0.5rem 0.75rem;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+ul[b-wzqbe5p1ly] {
+    margin: 0;
+    padding: 0 0.75rem 0.75rem;
+    list-style: none;
+}
+
+li[b-wzqbe5p1ly] {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+    padding: 0.4rem 0;
+    border-top: 1px solid #3d3d3d;
+}
+
+.sample[b-wzqbe5p1ly] {
+    display: flex;
+    flex: none;
+    align-items: center;
+    justify-content: center;
+    width: 3.5rem;
+    height: 2.25rem;
+    /* The ground of a map tile, which the dark red labels are read against. */
+    background-color: #7e8994;
+    border-radius: 6px;
+}
+
+p[b-wzqbe5p1ly] {
+    margin: 0;
+    font-size: 0.875rem;
+    /* Keeps line breaks typed into a description. */
+    white-space: pre-line;
+}
 /* /Components/Eldorado/MapViewer.razor.rz.scp.css */
 .map-viewer[b-hemm1t26dz] {
     display: flex;
@@ -166,6 +218,10 @@ input[type=number][b-uzhyhexodo] {
     color: #ddd;
     min-width: 7rem;
     text-align: center;
+}
+
+.viewer-window[b-hemm1t26dz] {
+    position: relative;
 }
 
 .viewer-svg[b-hemm1t26dz] {
@@ -415,6 +471,87 @@ img[b-zmciedbzxo] {
 
 .number-input[type=number][b-7be0x3kysa] {
     -moz-appearance: textfield;
+}
+
+.setup-notes[b-7be0x3kysa] {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    /* GamePage centers section content; the notes are left-aligned across the full width. */
+    align-self: stretch;
+}
+
+.setup-notes p[b-7be0x3kysa] {
+    margin: 0;
+}
+
+.setup-step[b-7be0x3kysa] {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 0.5rem 1rem;
+}
+
+.setup-image[b-7be0x3kysa] {
+    grid-column: 1 / -1;
+    justify-self: center;
+    max-width: 100%;
+}
+
+.page-end-space[b-7be0x3kysa] {
+    height: 6rem;
+}
+/* /Pages/EldoradoMapTiles.razor.rz.scp.css */
+.map-tiles-page[b-1ojjnr8na0] {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.map-tiles-page h1[b-1ojjnr8na0] {
+    text-align: center;
+}
+
+.back-link[b-1ojjnr8na0] {
+    align-self: flex-start;
+    padding: 0.5rem 0;
+    color: #a29bfe;
+    text-decoration: none;
+}
+
+.back-link:hover[b-1ojjnr8na0] {
+    text-decoration: underline;
+}
+
+/* Holds the shared shapes. Not display: none, or browsers drop its gradients. */
+.map-tile-defs[b-1ojjnr8na0] {
+    position: absolute;
+    width: 0;
+    height: 0;
+    overflow: hidden;
+}
+
+.map-tile-gallery[b-1ojjnr8na0] {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+}
+
+.map-tile-card[b-1ojjnr8na0] {
+    margin: 0;
+    padding: 1rem;
+    background-color: #262626;
+    border: 1px solid #3d3d3d;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.map-tile-card svg[b-1ojjnr8na0] {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto 0.5rem;
 }
 /* /Pages/FoodChain.razor.rz.scp.css */
 .modules-checklist[b-yy7ic7it70]{
