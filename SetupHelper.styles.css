@@ -8,11 +8,6 @@
     margin-top: 1em;
     margin-bottom: 1em;
 }
-.container-results[b-uzhyhexodo] {
-  margin-top: 1em;
-  margin-bottom: 1em;
-  }
-
   [b-uzhyhexodo] .player-form-input {
     background-color: #29201a;
     color: white;
@@ -74,24 +69,25 @@ input[b-uzhyhexodo]::-webkit-inner-spin-button {
 input[type=number][b-uzhyhexodo] {
   -moz-appearance: textfield;
 }
-/* /Components/Eldorado/EldoradoMap.razor.rz.scp.css */
-.map-viewport[b-62gd0d5aec] {
-  max-width: 100%;
-  overflow: auto;
-  margin-top: 2rem;
+/* /Components/DrawPlayersResult.razor.rz.scp.css */
+.container-results[b-p6444k05v1] {
+  margin-top: 1em;
+  margin-bottom: 1em;
+}
+/* /Components/Eldorado/EldoradoBoard.razor.rz.scp.css */
+.map-viewport[b-dqgbyed8cy] {
+    max-width: 100%;
+    overflow: auto;
+    margin-top: 2rem;
 }
 
-.map-svg[b-62gd0d5aec] {
-  display: block;
-  max-width: none;
+.map-svg[b-dqgbyed8cy] {
+    display: block;
+    max-width: none;
 }
 
-.temple-marker[b-62gd0d5aec] {
-  pointer-events: none;
-}
-
-.fog-marker[b-62gd0d5aec] {
-  pointer-events: none;
+.marker[b-dqgbyed8cy] {
+    pointer-events: none;
 }
 /* /Components/Eldorado/EldoradoTileText.razor.rz.scp.css */
 .tile-indicators[b-o4w4ebif7c] {
@@ -174,6 +170,39 @@ input[type=number][b-uzhyhexodo] {
   text-align: center;
   word-break: break-word;
 }
+/* /Components/GamePage.razor.rz.scp.css */
+.game-page[b-pseqjuwcqj] {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.game-title[b-pseqjuwcqj] {
+    text-align: center;
+}
+
+.game-section[b-pseqjuwcqj] {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 5px;
+}
+
+/* Hide sections whose slot rendered nothing (no notes yet, nothing generated yet). */
+.game-section:empty[b-pseqjuwcqj] {
+    display: none;
+}
+
+.home-link[b-pseqjuwcqj] {
+    align-self: flex-start;
+    padding: 0.5rem 0;
+    color: #a29bfe;
+    text-decoration: none;
+}
+
+.home-link:hover[b-pseqjuwcqj] {
+    text-decoration: underline;
+}
 /* /Components/MenuItem.razor.rz.scp.css */
 .text[b-zmciedbzxo] {
     font-family: Tahoma, Geneva, Verdana, sans-serif;
@@ -212,178 +241,7 @@ input[type=number][b-uzhyhexodo] {
 img[b-zmciedbzxo] {
     max-height: 180px;
 }
-/* /Layout/MainLayout.razor.rz.scp.css */
-.page[b-aagv2o3w1x] {
-    position: relative;
-    display: flex;
-    flex-direction: column;
-}
-
-main[b-aagv2o3w1x] {
-    flex: 1;
-}
-
-.sidebar[b-aagv2o3w1x] {
-    background-image: linear-gradient(180deg, rgb(5, 39, 103) 0%, #3a0647 70%);
-}
-
-.top-row[b-aagv2o3w1x] {
-    background-color: #f7f7f7;
-    border-bottom: 1px solid #d6d5d5;
-    justify-content: flex-end;
-    height: 3.5rem;
-    display: flex;
-    align-items: center;
-}
-
-    .top-row[b-aagv2o3w1x]  a, .top-row[b-aagv2o3w1x]  .btn-link {
-        white-space: nowrap;
-        margin-left: 1.5rem;
-        text-decoration: none;
-    }
-
-    .top-row[b-aagv2o3w1x]  a:hover, .top-row[b-aagv2o3w1x]  .btn-link:hover {
-        text-decoration: underline;
-    }
-
-    .top-row[b-aagv2o3w1x]  a:first-child {
-        overflow: hidden;
-        text-overflow: ellipsis;
-    }
-
-@media (max-width: 640.98px) {
-    .top-row[b-aagv2o3w1x] {
-        justify-content: space-between;
-    }
-
-    .top-row[b-aagv2o3w1x]  a, .top-row[b-aagv2o3w1x]  .btn-link {
-        margin-left: 0;
-    }
-}
-
-@media (min-width: 641px) {
-    .page[b-aagv2o3w1x] {
-        flex-direction: row;
-    }
-
-    .sidebar[b-aagv2o3w1x] {
-        width: 250px;
-        height: 100vh;
-        position: sticky;
-        top: 0;
-    }
-
-    .top-row[b-aagv2o3w1x] {
-        position: sticky;
-        top: 0;
-        z-index: 1;
-    }
-
-    .top-row.auth[b-aagv2o3w1x]  a:first-child {
-        flex: 1;
-        text-align: right;
-        width: 0;
-    }
-
-    .top-row[b-aagv2o3w1x], article[b-aagv2o3w1x] {
-        padding-left: 2rem !important;
-        padding-right: 1.5rem !important;
-    }
-}
-/* /Layout/NavMenu.razor.rz.scp.css */
-.navbar-toggler[b-yz8q6jsdq4] {
-    background-color: rgba(255, 255, 255, 0.1);
-}
-
-.top-row[b-yz8q6jsdq4] {
-    height: 3.5rem;
-    background-color: rgba(0,0,0,0.4);
-}
-
-.navbar-brand[b-yz8q6jsdq4] {
-    font-size: 1.1rem;
-}
-
-.bi[b-yz8q6jsdq4] {
-    display: inline-block;
-    position: relative;
-    width: 1.25rem;
-    height: 1.25rem;
-    margin-right: 0.75rem;
-    top: -1px;
-    background-size: cover;
-}
-
-.bi-house-door-fill-nav-menu[b-yz8q6jsdq4] {
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='white' class='bi bi-house-door-fill' viewBox='0 0 16 16'%3E%3Cpath d='M6.5 14.5v-3.505c0-.245.25-.495.5-.495h2c.25 0 .5.25.5.5v3.5a.5.5 0 0 0 .5.5h4a.5.5 0 0 0 .5-.5v-7a.5.5 0 0 0-.146-.354L13 5.793V2.5a.5.5 0 0 0-.5-.5h-1a.5.5 0 0 0-.5.5v1.293L8.354 1.146a.5.5 0 0 0-.708 0l-6 6A.5.5 0 0 0 1.5 7.5v7a.5.5 0 0 0 .5.5h4a.5.5 0 0 0 .5-.5Z'/%3E%3C/svg%3E");
-}
-
-.bi-plus-square-fill-nav-menu[b-yz8q6jsdq4] {
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='white' class='bi bi-plus-square-fill' viewBox='0 0 16 16'%3E%3Cpath d='M2 0a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H2zm6.5 4.5v3h3a.5.5 0 0 1 0 1h-3v3a.5.5 0 0 1-1 0v-3h-3a.5.5 0 0 1 0-1h3v-3a.5.5 0 0 1 1 0z'/%3E%3C/svg%3E");
-}
-
-.bi-list-nested-nav-menu[b-yz8q6jsdq4] {
-    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='white' class='bi bi-list-nested' viewBox='0 0 16 16'%3E%3Cpath fill-rule='evenodd' d='M4.5 11.5A.5.5 0 0 1 5 11h10a.5.5 0 0 1 0 1H5a.5.5 0 0 1-.5-.5zm-2-4A.5.5 0 0 1 3 7h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5zm-2-4A.5.5 0 0 1 1 3h10a.5.5 0 0 1 0 1H1a.5.5 0 0 1-.5-.5z'/%3E%3C/svg%3E");
-}
-
-.nav-item[b-yz8q6jsdq4] {
-    font-size: 0.9rem;
-    padding-bottom: 0.5rem;
-}
-
-    .nav-item:first-of-type[b-yz8q6jsdq4] {
-        padding-top: 1rem;
-    }
-
-    .nav-item:last-of-type[b-yz8q6jsdq4] {
-        padding-bottom: 1rem;
-    }
-
-    .nav-item[b-yz8q6jsdq4]  a {
-        color: #d7d7d7;
-        border-radius: 4px;
-        height: 3rem;
-        display: flex;
-        align-items: center;
-        line-height: 3rem;
-    }
-
-.nav-item[b-yz8q6jsdq4]  a.active {
-    background-color: rgba(255,255,255,0.37);
-    color: white;
-}
-
-.nav-item[b-yz8q6jsdq4]  a:hover {
-    background-color: rgba(255,255,255,0.1);
-    color: white;
-}
-
-@media (min-width: 641px) {
-    .navbar-toggler[b-yz8q6jsdq4] {
-        display: none;
-    }
-
-    .collapse[b-yz8q6jsdq4] {
-        /* Never collapse the sidebar for wide screens */
-        display: block;
-    }
-    
-    .nav-scrollable[b-yz8q6jsdq4] {
-        /* Allow sidebar to scroll for tall menus */
-        height: calc(100vh - 3.5rem);
-        overflow-y: auto;
-    }
-}
 /* /Pages/Chaos.razor.rz.scp.css */
-.container[b-6wjb0n5x77] {
-    display: flex;
-    flex: 1;
-    justify-content: center;
-    align-items: center;
-    flex-direction: column;
-    column-gap: 5px;
-    row-gap: 5px;
-}
 .image-container[b-6wjb0n5x77] {
     display: flex;
     align-items: center;
@@ -478,6 +336,8 @@ main[b-aagv2o3w1x] {
     display: flex;
     flex-direction: column;
     gap: 1rem;
+    /* GamePage centers section content; the map should use the full width. */
+    align-self: stretch;
 }
 
 .generated-map > button[b-7be0x3kysa] {
@@ -512,15 +372,6 @@ main[b-aagv2o3w1x] {
     -moz-appearance: textfield;
 }
 /* /Pages/FoodChain.razor.rz.scp.css */
-.container[b-yy7ic7it70] {
-    display: flex;
-    flex: 1;
-    justify-content: center;
-    align-items: center;
-    flex-direction: column;
-    column-gap: 5px;
-    row-gap: 5px;
-}
 .modules-checklist[b-yy7ic7it70]{
   align-items: start;
     row-gap: 5px;
@@ -550,16 +401,6 @@ input[type=number][b-yy7ic7it70] {
   gap: 8px;
   width: fit-content;
 }
-/* /Pages/Got.razor.rz.scp.css */
-.container[b-ti96capsdl] {
-    display: flex;
-    flex: 1;
-    justify-content: center;
-    align-items: center;
-    flex-direction: column;
-    column-gap: 5px;
-    row-gap: 5px;
-}
 /* /Pages/Home.razor.rz.scp.css */
 .container[b-2bxamqgo0x] {
     display: flex;
@@ -582,16 +423,6 @@ input[type=number][b-yy7ic7it70] {
     width: 200px;
 }
   
-/* /Pages/MassiveDarkness.razor.rz.scp.css */
-.container[b-93r4dkfzb5] {
-    display: flex;
-    flex: 1;
-    justify-content: center;
-    align-items: center;
-    flex-direction: column;
-    column-gap: 5px;
-    row-gap: 5px;
-}
 /* /Pages/Neuroshima.razor.rz.scp.css */
 .fractions-container[b-lkym3aak72] {
     display: flex;
@@ -618,16 +449,6 @@ input[type=number][b-yy7ic7it70] {
 
 
 /* /Pages/PuertoRico.razor.rz.scp.css */
-.container[b-pgyw7txure] {
-    display: flex;
-    flex: 1;
-    justify-content: center;
-    align-items: center;
-    flex-direction: column;
-    column-gap: 5px;
-    row-gap: 5px;
-}
-
 .buildings-container[b-pgyw7txure] {
     display: flex;
     flex-wrap: wrap;
