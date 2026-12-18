@@ -103,6 +103,10 @@ input[type=number][b-uzhyhexodo] {
   font-weight: 700;
 }
 
+.tile-indicators.addon text[b-o4w4ebif7c] {
+  fill: #ff1aff;
+}
+
 .rotation-icon[b-o4w4ebif7c] {
   font-size: 22px;
 }
@@ -214,6 +218,36 @@ p[b-wzqbe5p1ly] {
     opacity: 0.45;
 }
 
+.viewer-tools[b-hemm1t26dz] {
+    display: inline-flex;
+    gap: 0.25rem;
+}
+
+/* The chosen tool stays lit, like a pressed key. */
+.tool-button[aria-pressed="true"][b-hemm1t26dz] {
+    background-color: #a29bfe;
+    color: #1b1b1b;
+}
+
+.viewer-svg.tool-zoom-in[b-hemm1t26dz] {
+    cursor: zoom-in;
+}
+
+.viewer-svg.tool-zoom-out[b-hemm1t26dz] {
+    cursor: zoom-out;
+}
+
+/* While dragging, a finger moves the map, not the page. */
+.viewer-svg.tool-pan[b-hemm1t26dz] {
+    cursor: grab;
+    touch-action: none;
+    user-select: none;
+}
+
+.viewer-svg.tool-pan.dragging[b-hemm1t26dz] {
+    cursor: grabbing;
+}
+
 .viewer-status[b-hemm1t26dz] {
     color: #ddd;
     min-width: 7rem;
@@ -236,6 +270,11 @@ p[b-wzqbe5p1ly] {
 /* Same timing as the label counter-rotation in EldoradoBoard.razor.css, so labels stay upright mid-turn. */
 .camera[b-hemm1t26dz] {
     transition: transform 0.4s ease;
+}
+
+/* A drag follows the pointer at once. */
+.camera.dragging[b-hemm1t26dz] {
+    transition: none;
 }
 
 @media (prefers-reduced-motion: reduce) {
