@@ -75,19 +75,19 @@ input[type=number][b-uzhyhexodo] {
   margin-bottom: 1em;
 }
 /* /Components/Eldorado/EldoradoBoard.razor.rz.scp.css */
-.map-viewport[b-dqgbyed8cy] {
-    max-width: 100%;
-    overflow: auto;
-    margin-top: 2rem;
-}
-
-.map-svg[b-dqgbyed8cy] {
-    display: block;
-    max-width: none;
-}
-
 .marker[b-dqgbyed8cy] {
     pointer-events: none;
+}
+
+/* Same timing as .camera in MapViewer.razor.css, so labels stay upright mid-turn. */
+.label[b-dqgbyed8cy] {
+    transition: transform 0.4s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .label[b-dqgbyed8cy] {
+        transition: none;
+    }
 }
 /* /Components/Eldorado/EldoradoTileText.razor.rz.scp.css */
 .tile-indicators[b-o4w4ebif7c] {
@@ -141,6 +141,51 @@ input[type=number][b-uzhyhexodo] {
 .start-indicator[b-o4w4ebif7c] {
   font-size: 14px;
   letter-spacing: 0.5px;
+}
+/* /Components/Eldorado/MapViewer.razor.rz.scp.css */
+.map-viewer[b-hemm1t26dz] {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.viewer-controls[b-hemm1t26dz] {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem 0.5rem;
+}
+
+.viewer-controls .button-primary:disabled[b-hemm1t26dz] {
+    opacity: 0.45;
+}
+
+.viewer-status[b-hemm1t26dz] {
+    color: #ddd;
+    min-width: 7rem;
+    text-align: center;
+}
+
+.viewer-svg[b-hemm1t26dz] {
+    display: block;
+    width: 100%;
+    height: min(70vh, 720px);
+    background-color: #141414;
+    border: 1px solid #3d3d3d;
+    border-radius: 12px;
+}
+
+/* Same timing as the label counter-rotation in EldoradoBoard.razor.css, so labels stay upright mid-turn. */
+.camera[b-hemm1t26dz] {
+    transition: transform 0.4s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .camera[b-hemm1t26dz] {
+        transition: none;
+    }
 }
 /* /Components/FoodChain/FoodChainBoardTile.razor.rz.scp.css */
 .square[b-nak557kq65] {
