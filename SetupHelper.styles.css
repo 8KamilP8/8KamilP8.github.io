@@ -390,6 +390,188 @@ p[b-wzqbe5p1ly] {
 img[b-zmciedbzxo] {
     max-height: 180px;
 }
+/* /Components/PlayerCountTable.razor.rz.scp.css */
+/* Scroll sideways instead of overflowing the page when the table is wider than the screen. */
+.player-count-table-scroll[b-qdr3mrc5ey] {
+    max-width: 100%;
+    overflow-x: auto;
+}
+
+.player-count-table[b-qdr3mrc5ey] {
+    border-collapse: collapse;
+    margin: 1em 0;
+}
+
+.player-count-table th[b-qdr3mrc5ey],
+.player-count-table td[b-qdr3mrc5ey] {
+    padding: 0.4em 1em;
+    border: 1px solid #555;
+    text-align: center;
+}
+
+.player-count-table thead th[b-qdr3mrc5ey] {
+    background-color: #6c5ce7;
+    color: #fff;
+    white-space: nowrap;
+}
+
+.player-count-table thead th:first-child[b-qdr3mrc5ey] {
+    background-color: transparent;
+    border-top-color: transparent;
+    border-left-color: transparent;
+}
+
+.player-count-table tbody th[b-qdr3mrc5ey] {
+    text-align: left;
+    font-weight: 600;
+}
+
+.player-count-table tbody tr:nth-child(even)[b-qdr3mrc5ey] {
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+@media (max-width: 500px) {
+    .player-count-table th[b-qdr3mrc5ey],
+    .player-count-table td[b-qdr3mrc5ey] {
+        padding: 0.3em 0.5em;
+    }
+}
+/* /Components/PuertoRico/Building.razor.rz.scp.css */
+.building[b-9rogm8678b] {
+    position: relative;
+}
+
+.has-rules[b-9rogm8678b] {
+    cursor: help;
+}
+
+.has-rules:focus-visible[b-9rogm8678b] {
+    outline: 2px solid #a29bfe;
+    outline-offset: 4px;
+}
+
+/* ===== Description, styled after the rulebook's parchment pages ===== */
+
+.building-rules[b-9rogm8678b] {
+    display: none;
+    position: absolute;
+    /* Overlaps the tile a little, so the pointer never crosses a gap that would end the hover. */
+    top: calc(100% - 0.5rem);
+    left: 50%;
+    /* --shift-x and --max-height are set by Building.razor.js to keep it inside the window. */
+    transform: translateX(calc(-50% + var(--shift-x, 0px)));
+    z-index: 20;
+    width: min(26rem, 90vw);
+    max-height: min(70vh, var(--max-height, 70vh));
+    overflow-y: auto;
+    box-sizing: border-box;
+    padding: 1rem 1.25rem;
+    cursor: auto;
+    text-align: left;
+    color: #3b2a18;
+    font-family: Candara, Optima, 'Gill Sans', 'Trebuchet MS', sans-serif;
+    font-size: 0.95rem;
+    line-height: 1.4;
+    background-color: #efdcb4;
+    background-image:
+        radial-gradient(ellipse at 50% 45%, rgba(255, 249, 230, 0.75) 0%, rgba(255, 249, 230, 0) 65%),
+        radial-gradient(ellipse at 15% 10%, rgba(150, 105, 45, 0.18) 0%, rgba(150, 105, 45, 0) 35%),
+        radial-gradient(ellipse at 90% 85%, rgba(150, 105, 45, 0.2) 0%, rgba(150, 105, 45, 0) 40%),
+        radial-gradient(ellipse at 80% 20%, rgba(150, 105, 45, 0.1) 0%, rgba(150, 105, 45, 0) 30%);
+    border: 4px double #8b5e2e;
+    border-radius: 3px;
+    box-shadow:
+        inset 0 0 2.5rem rgba(125, 80, 30, 0.45),
+        0 0.5rem 1.5rem rgba(0, 0, 0, 0.65);
+}
+
+/* Not enough room below the tile: open upwards. */
+.has-rules[data-placement="above"] .building-rules[b-9rogm8678b] {
+    top: auto;
+    bottom: calc(100% - 0.5rem);
+}
+
+@media (hover: hover) {
+    .has-rules:hover .building-rules[b-9rogm8678b] {
+        display: block;
+    }
+}
+
+.open .building-rules[b-9rogm8678b] {
+    display: block;
+}
+
+.building-rules h4[b-9rogm8678b] {
+    margin: 0;
+    padding-bottom: 0.2rem;
+    border-bottom: 1px solid #8b5e2e;
+    color: #5c3b12;
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 1.25rem;
+    font-weight: 700;
+    font-variant: small-caps;
+    letter-spacing: 0.02em;
+}
+
+/* The rulebook prints the names of expansion I in green and of expansion II in red. */
+.origin-newbuildings h4[b-9rogm8678b] {
+    color: #3d6b1f;
+}
+
+.origin-nobles h4[b-9rogm8678b] {
+    color: #a8261b;
+}
+
+.building-rules p[b-9rogm8678b] {
+    margin: 0.5rem 0 0;
+}
+
+.building-rules .phase[b-9rogm8678b] {
+    margin-top: 0.15rem;
+    color: #7a5326;
+    font-style: italic;
+}
+
+/* Like the rulebook's side column. */
+.building-rules .summary[b-9rogm8678b] {
+    padding: 0.35rem 0.6rem;
+    border-left: 3px solid #8b5e2e;
+    background-color: rgba(139, 94, 46, 0.1);
+    font-style: italic;
+    font-weight: 600;
+}
+
+.building-rules .list-item[b-9rogm8678b] {
+    margin-top: 0.25rem;
+    padding-left: 1rem;
+}
+
+.building-rules .example[b-9rogm8678b] {
+    font-size: 0.85rem;
+    font-style: italic;
+}
+
+.building-rules .origin[b-9rogm8678b] {
+    margin-top: 0.75rem;
+    color: #7a5326;
+    font-size: 0.8rem;
+    text-align: right;
+}
+
+/* Phones: a panel along the bottom of the screen, so it never runs off the side of a narrow screen. */
+@media (max-width: 600px) {
+    .building-rules[b-9rogm8678b],
+    .has-rules[data-placement="above"] .building-rules[b-9rogm8678b] {
+        position: fixed;
+        top: auto;
+        bottom: 0.75rem;
+        left: 0.75rem;
+        right: 0.75rem;
+        transform: none;
+        width: auto;
+        max-height: 55vh;
+    }
+}
 /* /Pages/Chaos.razor.rz.scp.css */
 .image-container[b-6wjb0n5x77] {
     display: flex;
@@ -738,4 +920,59 @@ input[type=number][b-yy7ic7it70] {
     gap: 1ch;
     margin-top: 1em;
     margin-bottom: 1em;
+}
+
+.setup-controls[b-pgyw7txure] {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.setup-controls label:not(.checkbox-label)[b-pgyw7txure] {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.25rem;
+}
+
+.number-input[b-pgyw7txure] {
+    box-sizing: border-box;
+    border: 1px solid transparent;
+    border-radius: 12px;
+    outline: none;
+    background: #3D3D3D;
+    color: white;
+    text-align: center;
+    padding: 9px;
+    cursor: text;
+}
+
+.number-input[b-pgyw7txure]::-webkit-outer-spin-button,
+.number-input[b-pgyw7txure]::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+.number-input[type=number][b-pgyw7txure] {
+    -moz-appearance: textfield;
+}
+
+/* Room for a six-digit seed. */
+.number-input.seed-input[b-pgyw7txure] {
+    width: 7rem;
+}
+
+.setup-seed[b-pgyw7txure] {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem 1rem;
+}
+
+.buildings-hint[b-pgyw7txure] {
+    margin: 0.5rem 0 0;
+    font-size: 0.9rem;
+    opacity: 0.75;
 }
