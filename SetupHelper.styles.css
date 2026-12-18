@@ -79,6 +79,11 @@ input[type=number][b-uzhyhexodo] {
     pointer-events: none;
 }
 
+/* With the highlight tool, a map tile takes the click itself instead of the tile under it. */
+.marker.selectable[b-dqgbyed8cy] {
+    pointer-events: auto;
+}
+
 /* Same timing as .camera in MapViewer.razor.css, so labels stay upright mid-turn. */
 .label[b-dqgbyed8cy] {
     transition: transform 0.4s ease;
@@ -246,6 +251,10 @@ p[b-wzqbe5p1ly] {
 
 .viewer-svg.tool-pan.dragging[b-hemm1t26dz] {
     cursor: grabbing;
+}
+
+.viewer-svg.tool-highlight[b-hemm1t26dz] {
+    cursor: pointer;
 }
 
 .viewer-status[b-hemm1t26dz] {
@@ -535,6 +544,19 @@ img[b-zmciedbzxo] {
     grid-column: 1 / -1;
     justify-self: center;
     max-width: 100%;
+}
+
+/* Room for a six-digit seed. */
+.number-input.seed-input[b-7be0x3kysa] {
+    width: 7rem;
+}
+
+.map-seed[b-7be0x3kysa] {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem 1rem;
 }
 
 .page-end-space[b-7be0x3kysa] {
