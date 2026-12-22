@@ -572,6 +572,70 @@ img[b-zmciedbzxo] {
         max-height: 55vh;
     }
 }
+/* /Components/SeedInput.razor.rz.scp.css */
+.seed-field[b-wnm6kados1] {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.25rem;
+}
+
+.seed-row[b-wnm6kados1] {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    max-width: 100%;
+}
+
+.seed-input[b-wnm6kados1] {
+    box-sizing: border-box;
+    /* Room for the longest seed: a monospace character is exactly 1ch, plus padding and border. */
+    width: calc(var(--seed-chars) * 1ch + 20px);
+    min-width: 0;
+    border: 1px solid transparent;
+    border-radius: 12px;
+    outline: none;
+    background: #3D3D3D;
+    color: white;
+    text-align: center;
+    padding: 9px;
+    cursor: text;
+    /* Monospace tells 0 from O; seeds are shown in capitals however they were typed (parsing ignores case). */
+    font-family: ui-monospace, Consolas, monospace;
+    text-transform: uppercase;
+}
+
+.seed-input[b-wnm6kados1]::placeholder {
+    text-transform: none;
+}
+
+.seed-input:focus-visible[b-wnm6kados1] {
+    border-color: #a29bfe;
+}
+
+.seed-input.invalid[b-wnm6kados1] {
+    border-color: #ff7675;
+}
+
+.seed-error[b-wnm6kados1] {
+    max-width: 20rem;
+    color: #ff7675;
+    font-size: 0.85rem;
+    text-align: center;
+}
+/* /Components/SeedLink.razor.rz.scp.css */
+.seed-link[b-e72k96sobn] {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem 1rem;
+}
+
+/* Monospace tells 0 from O, as in the seed field. */
+.seed-link strong[b-e72k96sobn] {
+    font-family: ui-monospace, Consolas, monospace;
+}
 /* /Pages/Chaos.razor.rz.scp.css */
 .image-container[b-6wjb0n5x77] {
     display: flex;
@@ -726,19 +790,6 @@ img[b-zmciedbzxo] {
     grid-column: 1 / -1;
     justify-self: center;
     max-width: 100%;
-}
-
-/* Room for a six-digit seed. */
-.number-input.seed-input[b-7be0x3kysa] {
-    width: 7rem;
-}
-
-.map-seed[b-7be0x3kysa] {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: center;
-    gap: 0.5rem 1rem;
 }
 
 .page-end-space[b-7be0x3kysa] {
@@ -934,41 +985,6 @@ input[type=number][b-yy7ic7it70] {
     flex-direction: column;
     align-items: center;
     gap: 0.25rem;
-}
-
-.number-input[b-pgyw7txure] {
-    box-sizing: border-box;
-    border: 1px solid transparent;
-    border-radius: 12px;
-    outline: none;
-    background: #3D3D3D;
-    color: white;
-    text-align: center;
-    padding: 9px;
-    cursor: text;
-}
-
-.number-input[b-pgyw7txure]::-webkit-outer-spin-button,
-.number-input[b-pgyw7txure]::-webkit-inner-spin-button {
-    -webkit-appearance: none;
-    margin: 0;
-}
-
-.number-input[type=number][b-pgyw7txure] {
-    -moz-appearance: textfield;
-}
-
-/* Room for a six-digit seed. */
-.number-input.seed-input[b-pgyw7txure] {
-    width: 7rem;
-}
-
-.setup-seed[b-pgyw7txure] {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: center;
-    gap: 0.5rem 1rem;
 }
 
 .buildings-hint[b-pgyw7txure] {

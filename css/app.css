@@ -6,22 +6,44 @@ html, body {
 h1:focus {
     outline: none;
 }
-.button-primary {
+/* Button variants share one look and differ only in color. */
+.button-primary,
+.button-destructive {
     border: none;
     outline: none;
-    background-color: #6c5ce7;
+    background-color: var(--button-color);
     padding: 10px 20px;
     font-size: 12px;
     font-weight: 700;
     color: #fff;
     border-radius: 5px;
     transition: all ease 0.1s;
-    box-shadow: 0px 5px 0px 0px #a29bfe;
+    box-shadow: 0px 5px 0px 0px var(--button-shadow);
 }
-  
-.button-primary:active {
+
+.button-primary {
+    --button-color: #6c5ce7;
+    --button-shadow: #a29bfe;
+}
+
+/* For actions that clear or remove something. */
+.button-destructive {
+    --button-color: #d63031;
+    --button-shadow: #ff7675;
+}
+
+.button-primary:active,
+.button-destructive:active {
     transform: translateY(5px);
-    box-shadow: 0px 0px 0px 0px #a29bfe;
+    box-shadow: 0px 0px 0px 0px var(--button-shadow);
+}
+
+.button-primary:disabled,
+.button-destructive:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: 0px 5px 0px 0px var(--button-shadow);
 }
 
 .btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
