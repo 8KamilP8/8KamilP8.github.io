@@ -1,116 +1,101 @@
-/* /Components/AdvancedSettings.razor.rz.scp.css */
-.advanced-settings[b-flraysc9bm] {
-    align-self: stretch;
-}
-
-/* Block-level flex (button-primary is inline-flex), so auto margins can center it. */
-.advanced-settings summary[b-flraysc9bm] {
+/* /Chaos/Pages/Chaos.razor.rz.scp.css */
+.image-container[b-9n06562cda] {
     display: flex;
-    width: fit-content;
-    margin: 0 auto;
-    list-style: none;
-    cursor: pointer;
-    user-select: none;
-}
-
-.advanced-settings summary[b-flraysc9bm]::-webkit-details-marker {
-    display: none;
-}
-
-/* Open: stays in the pressed color, chevron points up. */
-.advanced-settings[open] summary[b-flraysc9bm] {
-    background-color: var(--button-active);
-}
-
-.state-icon[b-flraysc9bm] {
-    display: inline-flex;
-    transition: transform 0.15s ease;
-}
-
-.advanced-settings[open] .state-icon[b-flraysc9bm] {
-    transform: rotate(180deg);
-}
-
-.changed-note[b-flraysc9bm] {
-    font-weight: 400;
-}
-
-.advanced-content[b-flraysc9bm] {
-    display: flex;
-    flex-direction: column;
     align-items: center;
-    gap: var(--space-2);
-    margin-top: var(--space-2);
-    padding: var(--space-3);
-    border: 1px solid var(--color-border);
+    width: 250px; /* Set width for the container (adjust as needed) */
+    margin-top: 2em;
+    margin-bottom: 2em;
 }
-
-@media (prefers-reduced-motion: reduce) {
-    .state-icon[b-flraysc9bm] {
-        transition: none;
-    }
-}
-/* /Components/DrawPlayers.razor.rz.scp.css */
-.draw-players[b-uzhyhexodo] {
-    display: flex;
-    flex: 1;
+.tokens-container[b-9n06562cda]{
     justify-content: center;
-    align-items: center;
-    flex-direction: column;
-    gap: var(--space-3);
-}
-
-.draw-players label[b-uzhyhexodo] {
     display: flex;
     flex-wrap: wrap;
-    align-items: center;
-    justify-content: center;
-    gap: var(--space-2);
+    gap: 10px 10px;
 }
-
-.player-count[b-uzhyhexodo] {
-    display: flex;
-    gap: var(--space-2);
+.image[b-9n06562cda] {
+  height: 100px;
 }
-
-form[b-uzhyhexodo] {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-direction: column;
-    gap: var(--space-2);
+.image-text[b-9n06562cda] {
+  color: white; /* Adjust text color for better visibility on the image */
+  text-align: left; /* Center the text within the element */
+  margin-left: 20px;
 }
-/* /Components/DrawPlayersResult.razor.rz.scp.css */
-.container-results[b-p6444k05v1] {
-  margin-top: 1em;
-  margin-bottom: 1em;
+.parent[b-9n06562cda] {
+  position: relative;
+  text-align: center;
+  color: white;
 }
-/* /Components/Eldorado/EldoradoBoard.razor.rz.scp.css */
-.marker[b-dqgbyed8cy] {
+.map[b-9n06562cda] {
+  width: 100%;
+}
+.map-element[b-9n06562cda]{
+  position: absolute;
+  width: 8%;
+  border: 2px red solid;
+  border-radius: 100%;
+}
+.map1[b-9n06562cda] {
+  top: 3%;
+  left: 60%;
+}
+.map2[b-9n06562cda] {
+  top: 3%;
+  right: 1%;
+}
+.map3[b-9n06562cda] {
+  top: 22%;
+  right: 1%;
+}
+.map4[b-9n06562cda] {
+  top: 32%;
+  right: 10%;
+}
+.map5[b-9n06562cda] {
+  top: 42%;
+  right: 31%;
+}
+.map6[b-9n06562cda] {
+  bottom: 30%;
+  left: 45%;
+}
+.map7[b-9n06562cda] {
+  bottom: 21%;
+  left: 62%;
+}
+.map8[b-9n06562cda] {
+  bottom: 27%;
+  right: 1%;
+}
+.map9[b-9n06562cda] {
+  bottom: 10%;
+  right: 4%;
+}
+/* /Eldorado/Components/EldoradoBoard.razor.rz.scp.css */
+.marker[b-sb6jj5zwd5] {
     pointer-events: none;
 }
 
 /* With the highlight tool, a map tile takes the click itself instead of the tile under it. */
-.marker.selectable[b-dqgbyed8cy] {
+.marker.selectable[b-sb6jj5zwd5] {
     pointer-events: auto;
 }
 
 /* Same timing as .camera in MapViewer.razor.css, so labels stay upright mid-turn. */
-.label[b-dqgbyed8cy] {
+.label[b-sb6jj5zwd5] {
     transition: transform 0.4s ease;
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .label[b-dqgbyed8cy] {
+    .label[b-sb6jj5zwd5] {
         transition: none;
     }
 }
-/* /Components/Eldorado/EldoradoTileText.razor.rz.scp.css */
-.tile-indicators[b-o4w4ebif7c] {
+/* /Eldorado/Components/EldoradoTileText.razor.rz.scp.css */
+.tile-indicators[b-r1cptlqz13] {
   pointer-events: none;
 }
 
-.tile-indicators text[b-o4w4ebif7c] {
+.tile-indicators text[b-r1cptlqz13] {
   fill: #8b0000;
   stroke: #000000;
   stroke-linejoin: round;
@@ -119,51 +104,51 @@ form[b-uzhyhexodo] {
   font-weight: 700;
 }
 
-.tile-indicators.addon text[b-o4w4ebif7c] {
+.tile-indicators.addon text[b-r1cptlqz13] {
   fill: #ff1aff;
 }
 
-.rotation-icon[b-o4w4ebif7c] {
+.rotation-icon[b-r1cptlqz13] {
   font-size: 22px;
 }
 
-.rotation-count[b-o4w4ebif7c] {
+.rotation-count[b-r1cptlqz13] {
   font-size: 22px;
 }
 
-.coin-icon-ring[b-o4w4ebif7c],
-.coin-icon-inner-ring[b-o4w4ebif7c] {
+.coin-icon-ring[b-r1cptlqz13],
+.coin-icon-inner-ring[b-r1cptlqz13] {
   fill: #becbd860;
   stroke: #000000;
 }
 
-.coin-icon-ring[b-o4w4ebif7c] {
+.coin-icon-ring[b-r1cptlqz13] {
   stroke-width: 1.5px;
 }
 
-.coin-icon-inner-ring[b-o4w4ebif7c] {
+.coin-icon-inner-ring[b-r1cptlqz13] {
   fill: none;
   stroke-width: 0.75px;
 }
 
-.coin-side-letter[b-o4w4ebif7c] {
+.coin-side-letter[b-r1cptlqz13] {
   font-size: 11px;
 }
 
-.coin-side-number[b-o4w4ebif7c] {
+.coin-side-number[b-r1cptlqz13] {
   font-size: 22px;
 }
 
-.deck-number[b-o4w4ebif7c] {
+.deck-number[b-r1cptlqz13] {
   font-size: 22px;
 }
 
-.start-indicator[b-o4w4ebif7c] {
+.start-indicator[b-r1cptlqz13] {
   font-size: 14px;
   letter-spacing: 0.5px;
 }
-/* /Components/Eldorado/MapLegend.razor.rz.scp.css */
-.map-legend[b-wzqbe5p1ly] {
+/* /Eldorado/Components/MapLegend.razor.rz.scp.css */
+.map-legend[b-jeijyna0bg] {
     position: absolute;
     top: 0.5rem;
     left: 0.5rem;
@@ -176,19 +161,19 @@ form[b-uzhyhexodo] {
     border-radius: var(--radius);
 }
 
-summary[b-wzqbe5p1ly] {
+summary[b-jeijyna0bg] {
     padding: 0.5rem 0.75rem;
     font-weight: 700;
     cursor: pointer;
 }
 
-ul[b-wzqbe5p1ly] {
+ul[b-jeijyna0bg] {
     margin: 0;
     padding: 0 0.75rem 0.75rem;
     list-style: none;
 }
 
-li[b-wzqbe5p1ly] {
+li[b-jeijyna0bg] {
     display: flex;
     align-items: center;
     gap: 0.75rem;
@@ -196,7 +181,7 @@ li[b-wzqbe5p1ly] {
     border-top: 1px solid var(--color-border);
 }
 
-.sample[b-wzqbe5p1ly] {
+.sample[b-jeijyna0bg] {
     display: flex;
     flex: none;
     align-items: center;
@@ -208,21 +193,21 @@ li[b-wzqbe5p1ly] {
     border-radius: var(--radius);
 }
 
-p[b-wzqbe5p1ly] {
+p[b-jeijyna0bg] {
     margin: 0;
     font-size: 0.875rem;
     /* Keeps line breaks typed into a description. */
     white-space: pre-line;
 }
-/* /Components/Eldorado/MapViewer.razor.rz.scp.css */
-.map-viewer[b-hemm1t26dz] {
+/* /Eldorado/Components/MapViewer.razor.rz.scp.css */
+.map-viewer[b-2b8femogz6] {
     display: flex;
     flex-direction: column;
     gap: 1rem;
     margin-top: 2rem;
 }
 
-.viewer-controls[b-hemm1t26dz] {
+.viewer-controls[b-2b8femogz6] {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
@@ -230,52 +215,52 @@ p[b-wzqbe5p1ly] {
     gap: 0.75rem 0.5rem;
 }
 
-.viewer-tools[b-hemm1t26dz] {
+.viewer-tools[b-2b8femogz6] {
     display: inline-flex;
     gap: 0.25rem;
 }
 
 /* The chosen tool stays lit, like a pressed key. */
-.tool-button[aria-pressed="true"][b-hemm1t26dz] {
+.tool-button[aria-pressed="true"][b-2b8femogz6] {
     background-color: var(--color-parchment);
     border-color: var(--color-on-accent);
     box-shadow: inset 0 0 0 2px var(--color-accent-active);
 }
 
-.viewer-svg.tool-zoom-in[b-hemm1t26dz] {
+.viewer-svg.tool-zoom-in[b-2b8femogz6] {
     cursor: zoom-in;
 }
 
-.viewer-svg.tool-zoom-out[b-hemm1t26dz] {
+.viewer-svg.tool-zoom-out[b-2b8femogz6] {
     cursor: zoom-out;
 }
 
 /* While dragging, a finger moves the map, not the page. */
-.viewer-svg.tool-pan[b-hemm1t26dz] {
+.viewer-svg.tool-pan[b-2b8femogz6] {
     cursor: grab;
     touch-action: none;
     user-select: none;
 }
 
-.viewer-svg.tool-pan.dragging[b-hemm1t26dz] {
+.viewer-svg.tool-pan.dragging[b-2b8femogz6] {
     cursor: grabbing;
 }
 
-.viewer-svg.tool-highlight[b-hemm1t26dz] {
+.viewer-svg.tool-highlight[b-2b8femogz6] {
     cursor: pointer;
 }
 
-.viewer-status[b-hemm1t26dz] {
+.viewer-status[b-2b8femogz6] {
     color: var(--color-text-muted);
     min-width: 7rem;
     text-align: center;
 }
 
-.viewer-window[b-hemm1t26dz] {
+.viewer-window[b-2b8femogz6] {
     position: relative;
 }
 
-.viewer-svg[b-hemm1t26dz] {
+.viewer-svg[b-2b8femogz6] {
     display: block;
     width: 100%;
     height: min(70vh, 720px);
@@ -285,23 +270,133 @@ p[b-wzqbe5p1ly] {
 }
 
 /* Same timing as the label counter-rotation in EldoradoBoard.razor.css, so labels stay upright mid-turn. */
-.camera[b-hemm1t26dz] {
+.camera[b-2b8femogz6] {
     transition: transform 0.4s ease;
 }
 
 /* A drag follows the pointer at once. */
-.camera.dragging[b-hemm1t26dz] {
+.camera.dragging[b-2b8femogz6] {
     transition: none;
 }
 
 @media (prefers-reduced-motion: reduce) {
-    .camera[b-hemm1t26dz] {
+    .camera[b-2b8femogz6] {
         transition: none;
     }
 }
-/* /Components/FoodChain/FoodChainBoardTile.razor.rz.scp.css */
+/* /Eldorado/Pages/ElDorado.razor.rz.scp.css */
+.setup-controls[b-i751t9otca] {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.setup-controls label[b-i751t9otca] {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.25rem;
+}
+
+.generated-map[b-i751t9otca] {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    /* GamePage centers section content; the map should use the full width. */
+    align-self: stretch;
+}
+
+.generated-map > button[b-i751t9otca] {
+    align-self: flex-start;
+}
+
+.setup-notes[b-i751t9otca] {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    /* GamePage centers section content; the notes are left-aligned across the full width. */
+    align-self: stretch;
+}
+
+.setup-notes p[b-i751t9otca] {
+    margin: 0;
+}
+
+.setup-step[b-i751t9otca] {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 0.5rem 1rem;
+}
+
+.setup-image[b-i751t9otca] {
+    grid-column: 1 / -1;
+    justify-self: center;
+    max-width: 100%;
+}
+
+.page-end-space[b-i751t9otca] {
+    height: 6rem;
+}
+/* /Eldorado/Pages/EldoradoMapTiles.razor.rz.scp.css */
+.map-tiles-page[b-jkyla568rq] {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.map-tiles-page h1[b-jkyla568rq] {
+    text-align: center;
+}
+
+.back-link[b-jkyla568rq] {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-1);
+    align-self: flex-start;
+    padding: 0.5rem 0;
+    color: var(--color-accent);
+    text-decoration: none;
+}
+
+.back-link:hover[b-jkyla568rq] {
+    text-decoration: underline;
+}
+
+/* Holds the shared shapes. Not display: none, or browsers drop its gradients. */
+.map-tile-defs[b-jkyla568rq] {
+    position: absolute;
+    width: 0;
+    height: 0;
+    overflow: hidden;
+}
+
+.map-tile-gallery[b-jkyla568rq] {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1.5rem;
+}
+
+.map-tile-card[b-jkyla568rq] {
+    margin: 0;
+    padding: 1rem;
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    text-align: center;
+}
+
+.map-tile-card svg[b-jkyla568rq] {
+    display: block;
+    max-width: 100%;
+    height: auto;
+    margin: 0 auto 0.5rem;
+}
+/* /FoodChain/Components/FoodChainBoardTile.razor.rz.scp.css */
 /* Fills its grid cell; text sizes follow the tile's width (cqi), so small tiles on a phone stay readable. */
-.square[b-nak557kq65] {
+.square[b-8edlpaiukc] {
   container-type: inline-size;
   width: 100%;
   aspect-ratio: 1 / 1;
@@ -316,212 +411,78 @@ p[b-wzqbe5p1ly] {
   justify-content: center;
 }
 
-.rotate-icon[b-nak557kq65] {
+.rotate-icon[b-8edlpaiukc] {
   font-size: 36cqi;
   line-height: 1;
   user-select: none;
 }
 
-.square-content[b-nak557kq65] {
+.square-content[b-8edlpaiukc] {
   font-size: 40cqi;
   font-weight: 700;
   line-height: 1;
 }
-/* /Components/GamePage.razor.rz.scp.css */
-.game-page[b-pseqjuwcqj] {
-    display: flex;
-    flex-direction: column;
-    gap: var(--space-5);
-    width: 100%;
-    max-width: 64rem;
-    margin: 0 auto;
-}
-
-.game-title[b-pseqjuwcqj] {
+/* /FoodChain/Pages/FoodChain.razor.rz.scp.css */
+.advanced-heading[b-7en6whflun] {
     margin: 0;
-    text-align: center;
 }
 
-.game-section[b-pseqjuwcqj] {
+.modules-checklist[b-7en6whflun] {
     display: flex;
     flex-direction: column;
-    align-items: center;
-    gap: var(--space-2);
-    padding: var(--space-5);
-    background-color: var(--color-surface);
-    border: 1px solid var(--color-border);
-    border-radius: var(--radius);
+    align-items: start;
+    row-gap: 5px;
 }
 
-/* Hide sections whose slot rendered nothing (no notes yet, nothing generated yet). */
-.game-section:empty[b-pseqjuwcqj] {
-    display: none;
-}
-
-.home-link[b-pseqjuwcqj] {
-    display: inline-flex;
-    align-items: center;
-    gap: var(--space-1);
-    align-self: flex-start;
-    padding: var(--space-2) 0;
-    color: var(--color-accent);
-    text-decoration: none;
-}
-
-.home-link:hover[b-pseqjuwcqj] {
-    color: var(--color-accent-hover);
-    text-decoration: underline;
-}
-
-@media (max-width: 600px) {
-    .game-section[b-pseqjuwcqj] {
-        padding: var(--space-4) var(--space-3);
-    }
-}
-/* /Components/Icon.razor.rz.scp.css */
-.icon[b-c7n4clzp2g] {
-    flex: none;
-    width: 1.25em;
-    height: 1.25em;
-    vertical-align: -0.25em;
-}
-/* /Components/MenuItem.razor.rz.scp.css */
-.menu-card[b-zmciedbzxo] {
-    display: flex;
-    flex-direction: column;
-    height: 100%;
-    background-color: var(--color-surface);
-    border: 1px solid var(--color-border);
-    border-radius: var(--radius);
-    color: var(--color-text);
-    text-decoration: none;
-    transition: border-color 0.15s ease, transform 0.15s ease;
-}
-
-.menu-card:hover[b-zmciedbzxo],
-.menu-card:focus-visible[b-zmciedbzxo] {
-    border-color: var(--color-accent);
-    color: var(--color-accent);
-    transform: translateY(-2px);
-}
-
-/* Boxes differ in shape: each sits whole inside the same square, on the darker background. */
-.menu-card-image[b-zmciedbzxo] {
-    display: flex;
-    align-items: center;
+/* Columns shrink to fit the card instead of overflowing it; 96px is the largest tile. */
+.board-grid[b-7en6whflun] {
+    display: grid;
     justify-content: center;
-    aspect-ratio: 1 / 1;
-    min-height: 0;
-    overflow: hidden;
-    padding: var(--space-4);
-    background-color: var(--color-bg);
-}
-
-.menu-card-image img[b-zmciedbzxo] {
+    gap: clamp(4px, 1.5vw, 8px);
     width: 100%;
-    height: 100%;
-    object-fit: contain;
 }
-
-.menu-card-title[b-zmciedbzxo] {
-    flex: 1;
+/* /Neuroshima/Pages/Neuroshima.razor.rz.scp.css */
+.fractions-container[b-x9x938gq3k] {
     display: flex;
-    align-items: center;
+    flex-wrap: wrap;
     justify-content: center;
-    padding: var(--space-3);
-    border-top: 1px solid var(--color-border);
-    font-family: var(--font-heading);
-    font-size: 1.15rem;
-    font-weight: 700;
-    line-height: 1.25;
-    text-align: center;
+    align-items: center;
+    flex-direction: row;
+    column-gap: 5px;
+    row-gap: 5px;
 }
 
-@media (max-width: 600px) {
-    .menu-card-image[b-zmciedbzxo] {
-        padding: var(--space-2);
-    }
-
-    .menu-card-title[b-zmciedbzxo] {
-        padding: var(--space-2);
-        font-size: 0.95rem;
-    }
+.fraction-img[b-x9x938gq3k] {
+    width: 100px;
+    margin-bottom: 1em;
 }
 
-@media (prefers-reduced-motion: reduce) {
-    .menu-card[b-zmciedbzxo] {
-        transition: none;
-    }
-
-    .menu-card:hover[b-zmciedbzxo],
-    .menu-card:focus-visible[b-zmciedbzxo] {
-        transform: none;
-    }
-}
-/* /Components/PlayerCountTable.razor.rz.scp.css */
-/* Scroll sideways instead of overflowing the page when the table is wider than the screen. */
-.player-count-table-scroll[b-qdr3mrc5ey] {
-    max-width: 100%;
-    overflow-x: auto;
+.fraction[b-x9x938gq3k] {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    margin: 1em;
 }
 
-.player-count-table[b-qdr3mrc5ey] {
-    border-collapse: collapse;
-    margin: 1em 0;
-}
 
-.player-count-table th[b-qdr3mrc5ey],
-.player-count-table td[b-qdr3mrc5ey] {
-    padding: 0.4em 1em;
-    border: 1px solid var(--color-border);
-    text-align: center;
-}
-
-.player-count-table thead th[b-qdr3mrc5ey] {
-    background-color: var(--color-surface-raised);
-    color: var(--color-accent);
-    font-family: var(--font-heading);
-    white-space: nowrap;
-}
-
-.player-count-table thead th:first-child[b-qdr3mrc5ey] {
-    background-color: transparent;
-    border-top-color: transparent;
-    border-left-color: transparent;
-}
-
-.player-count-table tbody th[b-qdr3mrc5ey] {
-    text-align: left;
-    font-weight: 600;
-}
-
-.player-count-table tbody tr:nth-child(even)[b-qdr3mrc5ey] {
-    background-color: rgba(239, 220, 180, 0.04);
-}
-
-@media (max-width: 500px) {
-    .player-count-table th[b-qdr3mrc5ey],
-    .player-count-table td[b-qdr3mrc5ey] {
-        padding: 0.3em 0.5em;
-    }
-}
-/* /Components/PuertoRico/Building.razor.rz.scp.css */
-.building[b-9rogm8678b] {
+/* /PuertoRico/Components/Building.razor.rz.scp.css */
+.building[b-kzynrzicyq] {
     position: relative;
 }
 
-.has-rules[b-9rogm8678b] {
+.has-rules[b-kzynrzicyq] {
     cursor: help;
 }
 
-.has-rules:focus-visible[b-9rogm8678b] {
+.has-rules:focus-visible[b-kzynrzicyq] {
     outline: 2px solid var(--color-focus);
     outline-offset: 4px;
 }
 
 /* ===== Description, styled after the rulebook's parchment pages ===== */
 
-.building-rules[b-9rogm8678b] {
+.building-rules[b-kzynrzicyq] {
     display: none;
     position: absolute;
     /* Overlaps the tile a little, so the pointer never crosses a gap that would end the hover. */
@@ -555,22 +516,22 @@ p[b-wzqbe5p1ly] {
 }
 
 /* Not enough room below the tile: open upwards. */
-.has-rules[data-placement="above"] .building-rules[b-9rogm8678b] {
+.has-rules[data-placement="above"] .building-rules[b-kzynrzicyq] {
     top: auto;
     bottom: calc(100% - 0.5rem);
 }
 
 @media (hover: hover) {
-    .has-rules:hover .building-rules[b-9rogm8678b] {
+    .has-rules:hover .building-rules[b-kzynrzicyq] {
         display: block;
     }
 }
 
-.open .building-rules[b-9rogm8678b] {
+.open .building-rules[b-kzynrzicyq] {
     display: block;
 }
 
-.building-rules h4[b-9rogm8678b] {
+.building-rules h4[b-kzynrzicyq] {
     margin: 0;
     padding-bottom: 0.2rem;
     border-bottom: 1px solid #8b5e2e;
@@ -583,26 +544,26 @@ p[b-wzqbe5p1ly] {
 }
 
 /* The rulebook prints the names of expansion I in green and of expansion II in red. */
-.origin-newbuildings h4[b-9rogm8678b] {
+.origin-newbuildings h4[b-kzynrzicyq] {
     color: #3d6b1f;
 }
 
-.origin-nobles h4[b-9rogm8678b] {
+.origin-nobles h4[b-kzynrzicyq] {
     color: #a8261b;
 }
 
-.building-rules p[b-9rogm8678b] {
+.building-rules p[b-kzynrzicyq] {
     margin: 0.5rem 0 0;
 }
 
-.building-rules .phase[b-9rogm8678b] {
+.building-rules .phase[b-kzynrzicyq] {
     margin-top: 0.15rem;
     color: #7a5326;
     font-style: italic;
 }
 
 /* Like the rulebook's side column. */
-.building-rules .summary[b-9rogm8678b] {
+.building-rules .summary[b-kzynrzicyq] {
     padding: 0.35rem 0.6rem;
     border-left: 3px solid #8b5e2e;
     background-color: rgba(139, 94, 46, 0.1);
@@ -610,17 +571,17 @@ p[b-wzqbe5p1ly] {
     font-weight: 600;
 }
 
-.building-rules .list-item[b-9rogm8678b] {
+.building-rules .list-item[b-kzynrzicyq] {
     margin-top: 0.25rem;
     padding-left: 1rem;
 }
 
-.building-rules .example[b-9rogm8678b] {
+.building-rules .example[b-kzynrzicyq] {
     font-size: 0.85rem;
     font-style: italic;
 }
 
-.building-rules .origin[b-9rogm8678b] {
+.building-rules .origin[b-kzynrzicyq] {
     margin-top: 0.75rem;
     color: #7a5326;
     font-size: 0.8rem;
@@ -629,8 +590,8 @@ p[b-wzqbe5p1ly] {
 
 /* Phones: a panel along the bottom of the screen, so it never runs off the side of a narrow screen. */
 @media (max-width: 600px) {
-    .building-rules[b-9rogm8678b],
-    .has-rules[data-placement="above"] .building-rules[b-9rogm8678b] {
+    .building-rules[b-kzynrzicyq],
+    .has-rules[data-placement="above"] .building-rules[b-kzynrzicyq] {
         position: fixed;
         top: auto;
         bottom: 0.75rem;
@@ -641,328 +602,8 @@ p[b-wzqbe5p1ly] {
         max-height: 55vh;
     }
 }
-/* /Components/SeedInput.razor.rz.scp.css */
-.seed-field[b-wnm6kados1] {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: var(--space-1);
-}
-
-.seed-row[b-wnm6kados1] {
-    display: flex;
-    align-items: center;
-    gap: var(--space-2);
-    max-width: 100%;
-}
-
-.seed-input[b-wnm6kados1] {
-    /* Room for the longest seed: a monospace character is exactly 1ch, plus padding and border. */
-    width: calc(var(--seed-chars) * 1ch + 2 * var(--space-3) + 2px);
-    min-width: 0;
-    text-align: center;
-    /* Monospace tells 0 from O; seeds are shown in capitals however they were typed (parsing ignores case). */
-    font-family: var(--font-mono);
-    text-transform: uppercase;
-}
-
-.seed-input[b-wnm6kados1]::placeholder {
-    text-transform: none;
-}
-
-.seed-input:focus-visible[b-wnm6kados1] {
-    border-color: var(--color-accent);
-}
-
-.seed-input.invalid[b-wnm6kados1] {
-    border-color: var(--color-danger-hover);
-}
-
-.seed-error[b-wnm6kados1] {
-    max-width: 20rem;
-    color: var(--color-danger-hover);
-    font-size: 0.85rem;
-    text-align: center;
-}
-/* /Components/SeedLink.razor.rz.scp.css */
-.seed-link[b-e72k96sobn] {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: center;
-    gap: 0.5rem 1rem;
-}
-
-/* Monospace tells 0 from O, as in the seed field. */
-.seed-link strong[b-e72k96sobn] {
-    font-family: var(--font-mono);
-}
-/* /Pages/Chaos.razor.rz.scp.css */
-.image-container[b-6wjb0n5x77] {
-    display: flex;
-    align-items: center;
-    width: 250px; /* Set width for the container (adjust as needed) */
-    margin-top: 2em;
-    margin-bottom: 2em;
-}
-.tokens-container[b-6wjb0n5x77]{
-    justify-content: center;
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px 10px;
-}
-.image[b-6wjb0n5x77] {
-  height: 100px;
-}
-.image-text[b-6wjb0n5x77] {
-  color: white; /* Adjust text color for better visibility on the image */
-  text-align: left; /* Center the text within the element */
-  margin-left: 20px;
-}
-.parent[b-6wjb0n5x77] {
-  position: relative;
-  text-align: center;
-  color: white;
-}
-.map[b-6wjb0n5x77] {
-  width: 100%;
-}
-.map-element[b-6wjb0n5x77]{
-  position: absolute;
-  width: 8%;
-  border: 2px red solid;
-  border-radius: 100%;
-}
-.map1[b-6wjb0n5x77] {
-  top: 3%;
-  left: 60%;
-}
-.map2[b-6wjb0n5x77] {
-  top: 3%;
-  right: 1%;
-}
-.map3[b-6wjb0n5x77] {
-  top: 22%;
-  right: 1%;
-}
-.map4[b-6wjb0n5x77] {
-  top: 32%;
-  right: 10%;
-}
-.map5[b-6wjb0n5x77] {
-  top: 42%;
-  right: 31%;
-}
-.map6[b-6wjb0n5x77] {
-  bottom: 30%;
-  left: 45%;
-}
-.map7[b-6wjb0n5x77] {
-  bottom: 21%;
-  left: 62%;
-}
-.map8[b-6wjb0n5x77] {
-  bottom: 27%;
-  right: 1%;
-}
-.map9[b-6wjb0n5x77] {
-  bottom: 10%;
-  right: 4%;
-}
-/* /Pages/ElDorado.razor.rz.scp.css */
-.setup-controls[b-7be0x3kysa] {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 0.5rem;
-}
-
-.setup-controls label[b-7be0x3kysa] {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 0.25rem;
-}
-
-.generated-map[b-7be0x3kysa] {
-    display: flex;
-    flex-direction: column;
-    gap: 1rem;
-    /* GamePage centers section content; the map should use the full width. */
-    align-self: stretch;
-}
-
-.generated-map > button[b-7be0x3kysa] {
-    align-self: flex-start;
-}
-
-.setup-notes[b-7be0x3kysa] {
-    display: flex;
-    flex-direction: column;
-    gap: 0.75rem;
-    /* GamePage centers section content; the notes are left-aligned across the full width. */
-    align-self: stretch;
-}
-
-.setup-notes p[b-7be0x3kysa] {
-    margin: 0;
-}
-
-.setup-step[b-7be0x3kysa] {
-    display: grid;
-    grid-template-columns: minmax(0, 1fr) auto;
-    align-items: center;
-    gap: 0.5rem 1rem;
-}
-
-.setup-image[b-7be0x3kysa] {
-    grid-column: 1 / -1;
-    justify-self: center;
-    max-width: 100%;
-}
-
-.page-end-space[b-7be0x3kysa] {
-    height: 6rem;
-}
-/* /Pages/EldoradoMapTiles.razor.rz.scp.css */
-.map-tiles-page[b-1ojjnr8na0] {
-    display: flex;
-    flex-direction: column;
-    gap: 1.5rem;
-}
-
-.map-tiles-page h1[b-1ojjnr8na0] {
-    text-align: center;
-}
-
-.back-link[b-1ojjnr8na0] {
-    display: inline-flex;
-    align-items: center;
-    gap: var(--space-1);
-    align-self: flex-start;
-    padding: 0.5rem 0;
-    color: var(--color-accent);
-    text-decoration: none;
-}
-
-.back-link:hover[b-1ojjnr8na0] {
-    text-decoration: underline;
-}
-
-/* Holds the shared shapes. Not display: none, or browsers drop its gradients. */
-.map-tile-defs[b-1ojjnr8na0] {
-    position: absolute;
-    width: 0;
-    height: 0;
-    overflow: hidden;
-}
-
-.map-tile-gallery[b-1ojjnr8na0] {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 1.5rem;
-}
-
-.map-tile-card[b-1ojjnr8na0] {
-    margin: 0;
-    padding: 1rem;
-    background-color: var(--color-surface);
-    border: 1px solid var(--color-border);
-    border-radius: var(--radius);
-    text-align: center;
-}
-
-.map-tile-card svg[b-1ojjnr8na0] {
-    display: block;
-    max-width: 100%;
-    height: auto;
-    margin: 0 auto 0.5rem;
-}
-/* /Pages/FoodChain.razor.rz.scp.css */
-.advanced-heading[b-yy7ic7it70] {
-    margin: 0;
-}
-
-.modules-checklist[b-yy7ic7it70] {
-    display: flex;
-    flex-direction: column;
-    align-items: start;
-    row-gap: 5px;
-}
-
-/* Columns shrink to fit the card instead of overflowing it; 96px is the largest tile. */
-.board-grid[b-yy7ic7it70] {
-    display: grid;
-    justify-content: center;
-    gap: clamp(4px, 1.5vw, 8px);
-    width: 100%;
-}
-/* /Pages/Home.razor.rz.scp.css */
-.home-header[b-2bxamqgo0x] {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: var(--space-3);
-    text-align: center;
-}
-
-.home-header h1[b-2bxamqgo0x] {
-    margin: 0;
-}
-
-.logo[b-2bxamqgo0x] {
-    width: 128px;
-    height: 128px;
-}
-
-.game-grid[b-2bxamqgo0x] {
-    display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-    gap: var(--space-4);
-    max-width: 72rem;
-    margin: var(--space-6) auto;
-}
-
-@media (max-width: 600px) {
-    .logo[b-2bxamqgo0x] {
-        width: 88px;
-        height: 88px;
-    }
-
-    .game-grid[b-2bxamqgo0x] {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: var(--space-3);
-        margin-top: var(--space-5);
-    }
-}
-/* /Pages/Neuroshima.razor.rz.scp.css */
-.fractions-container[b-lkym3aak72] {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    align-items: center;
-    flex-direction: row;
-    column-gap: 5px;
-    row-gap: 5px;
-}
-
-.fraction-img[b-lkym3aak72] {
-    width: 100px;
-    margin-bottom: 1em;
-}
-
-.fraction[b-lkym3aak72] {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    margin: 1em;
-}
-
-
-/* /Pages/PuertoRico.razor.rz.scp.css */
-.buildings-container[b-pgyw7txure] {
+/* /PuertoRico/Pages/PuertoRico.razor.rz.scp.css */
+.buildings-container[b-w3lcqbqoas] {
     display: flex;
     flex-wrap: wrap;
     flex: 1;
@@ -972,7 +613,7 @@ p[b-wzqbe5p1ly] {
     margin-bottom: 25px;
 }
 
-.productions[b-pgyw7txure] {
+.productions[b-w3lcqbqoas] {
     display: flex;
     flex-wrap: wrap;
     gap: 1ch;
@@ -981,29 +622,29 @@ p[b-wzqbe5p1ly] {
     margin-bottom: 1ch;
 }
 
-.product[b-pgyw7txure] {
+.product[b-w3lcqbqoas] {
     width: 1.5em;
     height: 1.5em;
     border-radius: 50%;
     border: 1px solid var(--color-text-muted);
 }
-.blue[b-pgyw7txure] {
+.blue[b-w3lcqbqoas] {
     background-color: blue;
 }
-.white[b-pgyw7txure] {
+.white[b-w3lcqbqoas] {
     background-color: white;
 }
-.black[b-pgyw7txure] {
+.black[b-w3lcqbqoas] {
     background-color: black;
 }
-.brown[b-pgyw7txure] {
+.brown[b-w3lcqbqoas] {
     background-color: brown;
 }
-.yellow[b-pgyw7txure] {
+.yellow[b-w3lcqbqoas] {
     background-color: yellow;
 }
 
-.festival-container[b-pgyw7txure] {
+.festival-container[b-w3lcqbqoas] {
     display: flex;
     flex-direction: column;
     gap: 1ch;
@@ -1011,22 +652,381 @@ p[b-wzqbe5p1ly] {
     margin-bottom: 1em;
 }
 
-.setup-controls[b-pgyw7txure] {
+.setup-controls[b-w3lcqbqoas] {
     display: flex;
     flex-direction: column;
     align-items: center;
     gap: 0.5rem;
 }
 
-.setup-controls label:not(.checkbox-label)[b-pgyw7txure] {
+.setup-controls label:not(.checkbox-label)[b-w3lcqbqoas] {
     display: flex;
     flex-direction: column;
     align-items: center;
     gap: 0.25rem;
 }
 
-.buildings-hint[b-pgyw7txure] {
+.buildings-hint[b-w3lcqbqoas] {
     margin: 0.5rem 0 0;
     font-size: 0.9rem;
     color: var(--color-text-muted);
+}
+/* /Shared/Components/AdvancedSettings.razor.rz.scp.css */
+.advanced-settings[b-9nf8z0v3sm] {
+    align-self: stretch;
+}
+
+/* Block-level flex (button-primary is inline-flex), so auto margins can center it. */
+.advanced-settings summary[b-9nf8z0v3sm] {
+    display: flex;
+    width: fit-content;
+    margin: 0 auto;
+    list-style: none;
+    cursor: pointer;
+    user-select: none;
+}
+
+.advanced-settings summary[b-9nf8z0v3sm]::-webkit-details-marker {
+    display: none;
+}
+
+/* Open: stays in the pressed color, chevron points up. */
+.advanced-settings[open] summary[b-9nf8z0v3sm] {
+    background-color: var(--button-active);
+}
+
+.state-icon[b-9nf8z0v3sm] {
+    display: inline-flex;
+    transition: transform 0.15s ease;
+}
+
+.advanced-settings[open] .state-icon[b-9nf8z0v3sm] {
+    transform: rotate(180deg);
+}
+
+.changed-note[b-9nf8z0v3sm] {
+    font-weight: 400;
+}
+
+.advanced-content[b-9nf8z0v3sm] {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-2);
+    margin-top: var(--space-2);
+    padding: var(--space-3);
+    border: 1px solid var(--color-border);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .state-icon[b-9nf8z0v3sm] {
+        transition: none;
+    }
+}
+/* /Shared/Components/DrawPlayers.razor.rz.scp.css */
+.draw-players[b-7jcfl2kr6o] {
+    display: flex;
+    flex: 1;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: var(--space-3);
+}
+
+.draw-players label[b-7jcfl2kr6o] {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-2);
+}
+
+.player-count[b-7jcfl2kr6o] {
+    display: flex;
+    gap: var(--space-2);
+}
+
+form[b-7jcfl2kr6o] {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    gap: var(--space-2);
+}
+/* /Shared/Components/DrawPlayersResult.razor.rz.scp.css */
+.container-results[b-637020ioco] {
+  margin-top: 1em;
+  margin-bottom: 1em;
+}
+/* /Shared/Components/GamePage.razor.rz.scp.css */
+.game-page[b-06y4b92r80] {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-5);
+    width: 100%;
+    max-width: 64rem;
+    margin: 0 auto;
+}
+
+.game-title[b-06y4b92r80] {
+    margin: 0;
+    text-align: center;
+}
+
+.game-section[b-06y4b92r80] {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-2);
+    padding: var(--space-5);
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+}
+
+/* Hide sections whose slot rendered nothing (no notes yet, nothing generated yet). */
+.game-section:empty[b-06y4b92r80] {
+    display: none;
+}
+
+.home-link[b-06y4b92r80] {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-1);
+    align-self: flex-start;
+    padding: var(--space-2) 0;
+    color: var(--color-accent);
+    text-decoration: none;
+}
+
+.home-link:hover[b-06y4b92r80] {
+    color: var(--color-accent-hover);
+    text-decoration: underline;
+}
+
+@media (max-width: 600px) {
+    .game-section[b-06y4b92r80] {
+        padding: var(--space-4) var(--space-3);
+    }
+}
+/* /Shared/Components/Icon.razor.rz.scp.css */
+.icon[b-95stqh497q] {
+    flex: none;
+    width: 1.25em;
+    height: 1.25em;
+    vertical-align: -0.25em;
+}
+/* /Shared/Components/MenuItem.razor.rz.scp.css */
+.menu-card[b-ar31ib5bjz] {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    background-color: var(--color-surface);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius);
+    color: var(--color-text);
+    text-decoration: none;
+    transition: border-color 0.15s ease, transform 0.15s ease;
+}
+
+.menu-card:hover[b-ar31ib5bjz],
+.menu-card:focus-visible[b-ar31ib5bjz] {
+    border-color: var(--color-accent);
+    color: var(--color-accent);
+    transform: translateY(-2px);
+}
+
+/* Boxes differ in shape: each sits whole inside the same square, on the darker background. */
+.menu-card-image[b-ar31ib5bjz] {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    aspect-ratio: 1 / 1;
+    min-height: 0;
+    overflow: hidden;
+    padding: var(--space-4);
+    background-color: var(--color-bg);
+}
+
+.menu-card-image img[b-ar31ib5bjz] {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.menu-card-title[b-ar31ib5bjz] {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: var(--space-3);
+    border-top: 1px solid var(--color-border);
+    font-family: var(--font-heading);
+    font-size: 1.15rem;
+    font-weight: 700;
+    line-height: 1.25;
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+    .menu-card-image[b-ar31ib5bjz] {
+        padding: var(--space-2);
+    }
+
+    .menu-card-title[b-ar31ib5bjz] {
+        padding: var(--space-2);
+        font-size: 0.95rem;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .menu-card[b-ar31ib5bjz] {
+        transition: none;
+    }
+
+    .menu-card:hover[b-ar31ib5bjz],
+    .menu-card:focus-visible[b-ar31ib5bjz] {
+        transform: none;
+    }
+}
+/* /Shared/Components/PlayerCountTable.razor.rz.scp.css */
+/* Scroll sideways instead of overflowing the page when the table is wider than the screen. */
+.player-count-table-scroll[b-ban8duxvc6] {
+    max-width: 100%;
+    overflow-x: auto;
+}
+
+.player-count-table[b-ban8duxvc6] {
+    border-collapse: collapse;
+    margin: 1em 0;
+}
+
+.player-count-table th[b-ban8duxvc6],
+.player-count-table td[b-ban8duxvc6] {
+    padding: 0.4em 1em;
+    border: 1px solid var(--color-border);
+    text-align: center;
+}
+
+.player-count-table thead th[b-ban8duxvc6] {
+    background-color: var(--color-surface-raised);
+    color: var(--color-accent);
+    font-family: var(--font-heading);
+    white-space: nowrap;
+}
+
+.player-count-table thead th:first-child[b-ban8duxvc6] {
+    background-color: transparent;
+    border-top-color: transparent;
+    border-left-color: transparent;
+}
+
+.player-count-table tbody th[b-ban8duxvc6] {
+    text-align: left;
+    font-weight: 600;
+}
+
+.player-count-table tbody tr:nth-child(even)[b-ban8duxvc6] {
+    background-color: rgba(239, 220, 180, 0.04);
+}
+
+@media (max-width: 500px) {
+    .player-count-table th[b-ban8duxvc6],
+    .player-count-table td[b-ban8duxvc6] {
+        padding: 0.3em 0.5em;
+    }
+}
+/* /Shared/Components/SeedInput.razor.rz.scp.css */
+.seed-field[b-igr70ccjlu] {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-1);
+}
+
+.seed-row[b-igr70ccjlu] {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+    max-width: 100%;
+}
+
+.seed-input[b-igr70ccjlu] {
+    /* Room for the longest seed: a monospace character is exactly 1ch, plus padding and border. */
+    width: calc(var(--seed-chars) * 1ch + 2 * var(--space-3) + 2px);
+    min-width: 0;
+    text-align: center;
+    /* Monospace tells 0 from O; seeds are shown in capitals however they were typed (parsing ignores case). */
+    font-family: var(--font-mono);
+    text-transform: uppercase;
+}
+
+.seed-input[b-igr70ccjlu]::placeholder {
+    text-transform: none;
+}
+
+.seed-input:focus-visible[b-igr70ccjlu] {
+    border-color: var(--color-accent);
+}
+
+.seed-input.invalid[b-igr70ccjlu] {
+    border-color: var(--color-danger-hover);
+}
+
+.seed-error[b-igr70ccjlu] {
+    max-width: 20rem;
+    color: var(--color-danger-hover);
+    font-size: 0.85rem;
+    text-align: center;
+}
+/* /Shared/Components/SeedLink.razor.rz.scp.css */
+.seed-link[b-j6mv59mjdn] {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem 1rem;
+}
+
+/* Monospace tells 0 from O, as in the seed field. */
+.seed-link strong[b-j6mv59mjdn] {
+    font-family: var(--font-mono);
+}
+/* /Shared/Pages/Home.razor.rz.scp.css */
+.home-header[b-na4t56zmt9] {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-3);
+    text-align: center;
+}
+
+.home-header h1[b-na4t56zmt9] {
+    margin: 0;
+}
+
+.logo[b-na4t56zmt9] {
+    width: 128px;
+    height: 128px;
+}
+
+.game-grid[b-na4t56zmt9] {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: var(--space-4);
+    max-width: 72rem;
+    margin: var(--space-6) auto;
+}
+
+@media (max-width: 600px) {
+    .logo[b-na4t56zmt9] {
+        width: 88px;
+        height: 88px;
+    }
+
+    .game-grid[b-na4t56zmt9] {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: var(--space-3);
+        margin-top: var(--space-5);
+    }
 }
