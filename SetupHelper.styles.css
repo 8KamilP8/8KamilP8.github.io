@@ -467,37 +467,10 @@ p[b-jeijyna0bg] {
 
 
 /* /PuertoRico/Components/Building.razor.rz.scp.css */
-.building[b-kzynrzicyq] {
-    position: relative;
-}
-
-.has-rules[b-kzynrzicyq] {
-    cursor: help;
-}
-
-.has-rules:focus-visible[b-kzynrzicyq] {
-    outline: 2px solid var(--color-focus);
-    outline-offset: 4px;
-}
-
 /* ===== Description, styled after the rulebook's parchment pages ===== */
 
-.building-rules[b-kzynrzicyq] {
-    display: none;
-    position: absolute;
-    /* Overlaps the tile a little, so the pointer never crosses a gap that would end the hover. */
-    top: calc(100% - 0.5rem);
-    left: 50%;
-    /* --shift-x and --max-height are set by Building.razor.js to keep it inside the window. */
-    transform: translateX(calc(-50% + var(--shift-x, 0px)));
-    z-index: 20;
-    width: min(26rem, 90vw);
-    max-height: min(70vh, var(--max-height, 70vh));
-    overflow-y: auto;
-    box-sizing: border-box;
-    padding: 1rem 1.25rem;
-    cursor: auto;
-    text-align: left;
+/* The panel itself is rendered by HelpTip, its content by this component. */
+.building[b-kzynrzicyq]  .building-rules {
     color: #3b2a18;
     font-family: Candara, Optima, 'Gill Sans', 'Trebuchet MS', sans-serif;
     font-size: 0.95rem;
@@ -515,23 +488,7 @@ p[b-jeijyna0bg] {
         0 0.5rem 1.5rem rgba(0, 0, 0, 0.65);
 }
 
-/* Not enough room below the tile: open upwards. */
-.has-rules[data-placement="above"] .building-rules[b-kzynrzicyq] {
-    top: auto;
-    bottom: calc(100% - 0.5rem);
-}
-
-@media (hover: hover) {
-    .has-rules:hover .building-rules[b-kzynrzicyq] {
-        display: block;
-    }
-}
-
-.open .building-rules[b-kzynrzicyq] {
-    display: block;
-}
-
-.building-rules h4[b-kzynrzicyq] {
+.building[b-kzynrzicyq]  .building-rules h4 {
     margin: 0;
     padding-bottom: 0.2rem;
     border-bottom: 1px solid #8b5e2e;
@@ -544,26 +501,26 @@ p[b-jeijyna0bg] {
 }
 
 /* The rulebook prints the names of expansion I in green and of expansion II in red. */
-.origin-newbuildings h4[b-kzynrzicyq] {
+.building[b-kzynrzicyq]  .origin-newbuildings h4 {
     color: #3d6b1f;
 }
 
-.origin-nobles h4[b-kzynrzicyq] {
+.building[b-kzynrzicyq]  .origin-nobles h4 {
     color: #a8261b;
 }
 
-.building-rules p[b-kzynrzicyq] {
+.building[b-kzynrzicyq]  .building-rules p {
     margin: 0.5rem 0 0;
 }
 
-.building-rules .phase[b-kzynrzicyq] {
+.building[b-kzynrzicyq]  .building-rules .phase {
     margin-top: 0.15rem;
     color: #7a5326;
     font-style: italic;
 }
 
 /* Like the rulebook's side column. */
-.building-rules .summary[b-kzynrzicyq] {
+.building[b-kzynrzicyq]  .building-rules .summary {
     padding: 0.35rem 0.6rem;
     border-left: 3px solid #8b5e2e;
     background-color: rgba(139, 94, 46, 0.1);
@@ -571,36 +528,21 @@ p[b-jeijyna0bg] {
     font-weight: 600;
 }
 
-.building-rules .list-item[b-kzynrzicyq] {
+.building[b-kzynrzicyq]  .building-rules .list-item {
     margin-top: 0.25rem;
     padding-left: 1rem;
 }
 
-.building-rules .example[b-kzynrzicyq] {
+.building[b-kzynrzicyq]  .building-rules .example {
     font-size: 0.85rem;
     font-style: italic;
 }
 
-.building-rules .origin[b-kzynrzicyq] {
+.building[b-kzynrzicyq]  .building-rules .origin {
     margin-top: 0.75rem;
     color: #7a5326;
     font-size: 0.8rem;
     text-align: right;
-}
-
-/* Phones: a panel along the bottom of the screen, so it never runs off the side of a narrow screen. */
-@media (max-width: 600px) {
-    .building-rules[b-kzynrzicyq],
-    .has-rules[data-placement="above"] .building-rules[b-kzynrzicyq] {
-        position: fixed;
-        top: auto;
-        bottom: 0.75rem;
-        left: 0.75rem;
-        right: 0.75rem;
-        transform: none;
-        width: auto;
-        max-height: 55vh;
-    }
 }
 /* /PuertoRico/Pages/PuertoRico.razor.rz.scp.css */
 .buildings-container[b-w3lcqbqoas] {
@@ -722,6 +664,26 @@ p[b-jeijyna0bg] {
     .state-icon[b-9nf8z0v3sm] {
         transition: none;
     }
+}
+/* /Shared/Components/DrawFirstPlayer.razor.rz.scp.css */
+.draw-first-player[b-hpsrk3jgt8] {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-2);
+    width: 100%;
+}
+
+.player-name[b-hpsrk3jgt8] {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-2);
+}
+/* /Shared/Components/DrawFirstPlayerResult.razor.rz.scp.css */
+.first-player[b-d2j0ckk456] {
+    margin: 0;
 }
 /* /Shared/Components/DrawPlayers.razor.rz.scp.css */
 .draw-players[b-7jcfl2kr6o] {
@@ -928,6 +890,65 @@ form[b-7jcfl2kr6o] {
         padding: var(--space-4) var(--space-3);
     }
 }
+/* /Shared/Components/HelpTip.razor.rz.scp.css */
+.help-tip[b-ej9x61vzha] {
+    position: relative;
+    cursor: help;
+}
+
+.help-tip:focus-visible[b-ej9x61vzha] {
+    outline: 2px solid var(--color-focus);
+    outline-offset: 4px;
+}
+
+.help-panel[b-ej9x61vzha] {
+    display: none;
+    position: absolute;
+    /* Overlaps the content a little, so the pointer never crosses a gap that would end the hover. */
+    top: calc(100% - 0.5rem);
+    left: 50%;
+    /* --shift-x and --max-height are set by HelpTip.razor.js to keep it inside the window. */
+    transform: translateX(calc(-50% + var(--shift-x, 0px)));
+    z-index: 20;
+    width: min(26rem, 90vw);
+    max-height: min(70vh, var(--max-height, 70vh));
+    overflow-y: auto;
+    box-sizing: border-box;
+    padding: 1rem 1.25rem;
+    cursor: auto;
+    text-align: left;
+}
+
+/* Not enough room below: open upwards. */
+.help-tip[data-placement="above"] .help-panel[b-ej9x61vzha] {
+    top: auto;
+    bottom: calc(100% - 0.5rem);
+}
+
+@media (hover: hover) {
+    .help-tip:hover .help-panel[b-ej9x61vzha] {
+        display: block;
+    }
+}
+
+.open .help-panel[b-ej9x61vzha] {
+    display: block;
+}
+
+/* Phones: a panel along the bottom of the screen, so it never runs off the side of a narrow screen. */
+@media (max-width: 600px) {
+    .help-panel[b-ej9x61vzha],
+    .help-tip[data-placement="above"] .help-panel[b-ej9x61vzha] {
+        position: fixed;
+        top: auto;
+        bottom: 0.75rem;
+        left: 0.75rem;
+        right: 0.75rem;
+        transform: none;
+        width: auto;
+        max-height: 55vh;
+    }
+}
 /* /Shared/Components/Icon.razor.rz.scp.css */
 .icon[b-95stqh497q] {
     flex: none;
@@ -1007,6 +1028,21 @@ form[b-7jcfl2kr6o] {
     .menu-card:focus-visible[b-ar31ib5bjz] {
         transform: none;
     }
+}
+/* /Shared/Components/PlayerCountInput.razor.rz.scp.css */
+.player-count-label[b-kpvzg4psgy] {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-2);
+}
+
+/* The input and its buttons stretch to one height, so their edges line up. */
+.player-count[b-kpvzg4psgy] {
+    display: inline-flex;
+    align-items: stretch;
+    gap: var(--space-2);
 }
 /* /Shared/Components/PlayerCountTable.razor.rz.scp.css */
 /* Scroll sideways instead of overflowing the page when the table is wider than the screen. */
@@ -1161,4 +1197,113 @@ form[b-7jcfl2kr6o] {
         gap: var(--space-3);
         margin-top: var(--space-5);
     }
+}
+/* /TerraformacjaMarsa/Components/GoalTile.razor.rz.scp.css */
+.goal[b-13lglxv8r2] {
+    width: clamp(8rem, 17%, 11rem);
+}
+
+.goal img[b-13lglxv8r2] {
+    display: block;
+    width: 100%;
+    aspect-ratio: 5 / 3;
+    object-fit: contain;
+}
+
+/* ===== Description, styled after the game box: a dark console with Mars rising behind it ===== */
+
+/* The panel itself is rendered by HelpTip, its content by this component. */
+.goal[b-13lglxv8r2]  .goal-panel {
+    --mars: #e8743b;
+    --mars-bright: #ffb07a;
+    padding: 1.1rem 1.4rem 1.3rem;
+    color: #f3e6dc;
+    font-family: Bahnschrift, 'DIN Alternate', 'Roboto Condensed', 'Segoe UI', system-ui, sans-serif;
+    line-height: 1.5;
+    background-color: #14100f;
+    background-image:
+        /* bright corners, like a targeting frame */
+        linear-gradient(var(--mars-bright), var(--mars-bright)),
+        linear-gradient(var(--mars-bright), var(--mars-bright)),
+        linear-gradient(var(--mars-bright), var(--mars-bright)),
+        linear-gradient(var(--mars-bright), var(--mars-bright)),
+        /* scan lines */
+        repeating-linear-gradient(0deg, rgba(255, 176, 122, 0.045) 0 1px, transparent 1px 4px),
+        /* the planet's lit edge and its body */
+        radial-gradient(circle 15rem at calc(100% + 2rem) calc(100% + 9rem), #4a1c0d 0, #5a2110 86%, #b5512a 93%, rgba(200, 90, 40, 0.2) 95%, transparent 100%),
+        linear-gradient(160deg, #1d2329 0%, #14100f 60%);
+    background-repeat: no-repeat, no-repeat, no-repeat, no-repeat, repeat, no-repeat, no-repeat;
+    background-size: 1.75rem 3px, 3px 1.75rem, 1.75rem 3px, 3px 1.75rem, auto, auto, auto;
+    background-position: 0 0, 0 0, 100% 100%, 100% 100%, 0 0, 0 0, 0 0;
+    border: 1px solid rgba(232, 116, 59, 0.6);
+    box-shadow:
+        0 0 1.25rem rgba(232, 116, 59, 0.35),
+        0 0.5rem 1.5rem rgba(0, 0, 0, 0.7);
+}
+
+.kind[b-13lglxv8r2] {
+    margin: 0;
+    color: var(--mars-bright);
+    font-size: 0.75rem;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+}
+
+.goal h3[b-13lglxv8r2] {
+    margin: 0.1rem 0 0.6rem;
+    padding-bottom: 0.45rem;
+    border-bottom: 1px solid var(--mars);
+    color: #fff;
+    font-family: inherit;
+    font-size: 1.3rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.description[b-13lglxv8r2] {
+    margin: 0;
+    text-shadow: 0 1px 3px #000;
+}
+/* /TerraformacjaMarsa/Pages/TerraformacjaMarsa.razor.rz.scp.css */
+.advanced-heading[b-gxwx331oda],
+.no-boards[b-gxwx331oda] {
+    margin: 0;
+}
+
+.board-checklist[b-gxwx331oda] {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    row-gap: var(--space-2);
+}
+
+.board-name[b-gxwx331oda] {
+    margin: 0;
+    font-family: var(--font-heading);
+    font-size: clamp(3rem, 14vw, 5.5rem);
+    font-weight: 700;
+    line-height: 1.1;
+    text-transform: uppercase;
+}
+
+.goals-heading[b-gxwx331oda] {
+    margin: var(--space-3) 0 0;
+    font-size: 1.5rem;
+}
+
+/* Five in a row on a wide screen, two on a phone; an incomplete last row is centered. */
+.goals[b-gxwx331oda] {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--space-4);
+    width: 100%;
+}
+
+.goals-hint[b-gxwx331oda] {
+    margin: 0;
+    color: var(--color-text-muted);
+    font-size: 0.9rem;
+    text-align: center;
 }
