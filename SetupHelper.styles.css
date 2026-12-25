@@ -394,6 +394,52 @@ p[b-jeijyna0bg] {
     height: auto;
     margin: 0 auto 0.5rem;
 }
+/* /FoodChain/Components/AchievementCard.razor.rz.scp.css */
+.achievement[b-v6pszafmzj] {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-1);
+    padding: 0;
+    border: none;
+    background: none;
+    color: var(--color-text);
+    font: inherit;
+    cursor: pointer;
+    /* Quick taps on a phone must not zoom the page. */
+    touch-action: manipulation;
+}
+
+.card[b-v6pszafmzj] {
+    position: relative;
+    display: block;
+    width: 100%;
+}
+
+.card img[b-v6pszafmzj] {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.achievement[aria-pressed=true] img[b-v6pszafmzj] {
+    filter: grayscale(0.8) brightness(0.55);
+}
+
+.cross[b-v6pszafmzj] {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    fill: none;
+    stroke: #e3271b;
+    stroke-width: 9;
+}
+
+.marker[b-v6pszafmzj] {
+    font-size: 0.8rem;
+    line-height: 1.25;
+    text-align: center;
+}
 /* /FoodChain/Components/FoodChainBoardTile.razor.rz.scp.css */
 /* Fills its grid cell; text sizes follow the tile's width (cqi), so small tiles on a phone stay readable. */
 .square[b-8edlpaiukc] {
@@ -439,6 +485,66 @@ p[b-jeijyna0bg] {
     display: grid;
     justify-content: center;
     gap: clamp(4px, 1.5vw, 8px);
+    width: 100%;
+}
+
+.result-part[b-7en6whflun] {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-3);
+    width: 100%;
+    padding-top: var(--space-4);
+    border-top: 1px solid var(--color-border);
+}
+
+.result-part h2[b-7en6whflun] {
+    margin: 0;
+    font-size: 1.5rem;
+    text-align: center;
+}
+
+.scenario-description[b-7en6whflun],
+.hint[b-7en6whflun] {
+    max-width: 65ch;
+    margin: 0;
+    color: var(--color-text-muted);
+    text-align: center;
+}
+
+/* Centered as a block, so the bullets stay in line. */
+.player-count-steps[b-7en6whflun] {
+    margin: 0;
+    padding-left: 1.25rem;
+}
+
+.modules[b-7en6whflun] {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+    gap: var(--space-3);
+    width: 100%;
+}
+
+.module[b-7en6whflun] {
+    padding: var(--space-3) var(--space-4);
+    background-color: var(--color-surface-raised);
+    border: 1px solid var(--color-border);
+}
+
+.module h3[b-7en6whflun] {
+    margin: 0 0 var(--space-2);
+}
+
+.module ul[b-7en6whflun] {
+    margin: 0;
+    padding-left: 1.25rem;
+}
+
+/* Three cards side by side on a phone. */
+.achievements-grid[b-7en6whflun] {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(clamp(5.5rem, 27%, 9rem), 1fr));
+    gap: var(--space-3) var(--space-2);
     width: 100%;
 }
 /* /Neuroshima/Pages/Neuroshima.razor.rz.scp.css */
