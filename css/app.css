@@ -1,6 +1,3 @@
-/* ===== Design tokens =====
-   One neutral board-game palette: dark wood and black, with doubloon gold and rulebook parchment
-   as accents. Game-specific pieces (map tiles, goods, markers) keep their own colors. */
 :root {
     --color-bg: #15100c;
     --color-surface: #221a14;
@@ -19,7 +16,6 @@
     --color-on-danger: #f6e7d8;
     --color-focus: #efdcb4;
 
-    /* Square corners everywhere, like cardboard tiles. */
     --radius: 0;
 
     --font-body: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
@@ -33,8 +29,6 @@
     --space-5: 1.5rem;
     --space-6: 2rem;
 }
-
-/* ===== Base ===== */
 
 html, body {
     font-family: var(--font-body);
@@ -106,7 +100,6 @@ a:hover {
     opacity: 1;
 }
 
-/* Drawn in the theme: a dark square that fills with gold when checked. */
 input[type=checkbox] {
     appearance: none;
     flex: none;
@@ -138,7 +131,6 @@ input[type=radio] {
     accent-color: var(--color-accent);
 }
 
-/* A checkbox and its text, with room between them. Zero specificity: a page's own label layout wins. */
 :where(label:has(> input[type=checkbox])) {
     display: inline-flex;
     align-items: center;
@@ -146,7 +138,6 @@ input[type=radio] {
     cursor: pointer;
 }
 
-/* A short number with +/- buttons beside it. */
 .number-input {
     width: 3.5rem;
     text-align: center;
@@ -158,9 +149,6 @@ input[type=radio] {
     -webkit-appearance: none;
     margin: 0;
 }
-
-/* ===== Buttons =====
-   Variants share one look and differ only in color. */
 
 .button-primary,
 .button-destructive {
@@ -190,7 +178,6 @@ input[type=radio] {
     --button-text: var(--color-on-accent);
 }
 
-/* For actions that clear or remove something. */
 .button-destructive {
     --button-color: var(--color-danger);
     --button-hover: var(--color-danger-hover);
@@ -199,7 +186,6 @@ input[type=radio] {
     --button-text: var(--color-on-danger);
 }
 
-/* A button that shows only an icon: square, with its name in aria-label and title. */
 .icon-button {
     min-width: 2.75rem;
     padding: var(--space-2);
@@ -224,11 +210,8 @@ input[type=radio] {
     transform: none;
 }
 
-/* ===== Layout ===== */
-
 .content {
-    padding-top: var(--space-4);
-    padding-bottom: var(--space-6);
+    padding: var(--space-4) var(--space-5) var(--space-6);
 }
 
 .valid.modified:not([type=checkbox]) {

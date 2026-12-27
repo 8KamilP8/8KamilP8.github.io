@@ -9,7 +9,6 @@
     width: 100%;
 }
 
-/* Only carries the coordinates below: the token and the barrel are placed against the board. */
 .slot[b-z54u1jk2sv] {
     display: contents;
 }
@@ -26,7 +25,6 @@
     left: var(--token-x);
     top: var(--token-y);
     width: 4.9%;
-    /* The outline of the token: a rounded bottom. */
     border-radius: 10% 10% 50% 50%;
 }
 
@@ -81,7 +79,6 @@
     margin-left: auto;
 }
 
-/* The tokens are tiny on a phone: a thick border would cover them. */
 @media (max-width: 600px) {
     .token[b-z54u1jk2sv],
     .barrel[b-z54u1jk2sv] {
@@ -92,7 +89,7 @@
 .image-container[b-9n06562cda] {
     display: flex;
     align-items: center;
-    width: 250px; /* Set width for the container (adjust as needed) */
+    width: 250px;
     margin-top: 2em;
     margin-bottom: 2em;
 }
@@ -106,11 +103,12 @@
   height: 100px;
 }
 .image-text[b-9n06562cda] {
-  color: white; /* Adjust text color for better visibility on the image */
-  text-align: left; /* Center the text within the element */
+  color: white;
+  text-align: left;
   margin-left: 20px;
 }
 .parent[b-9n06562cda] {
+  margin-top: 1rem;
   position: relative;
   text-align: center;
   color: white;
@@ -165,7 +163,6 @@
     pointer-events: none;
 }
 
-/* With the highlight tool, a map tile takes the click itself instead of the tile under it. */
 .marker.selectable[b-sb6jj5zwd5] {
     pointer-events: auto;
 }
@@ -278,7 +275,6 @@ li[b-jeijyna0bg] {
     justify-content: center;
     width: 3.5rem;
     height: 2.25rem;
-    /* The ground of a map tile, which the dark red labels are read against. */
     background-color: #7e8994;
     border-radius: var(--radius);
 }
@@ -286,7 +282,6 @@ li[b-jeijyna0bg] {
 p[b-jeijyna0bg] {
     margin: 0;
     font-size: 0.875rem;
-    /* Keeps line breaks typed into a description. */
     white-space: pre-line;
 }
 /* /Eldorado/Components/MapViewer.razor.rz.scp.css */
@@ -310,7 +305,6 @@ p[b-jeijyna0bg] {
     gap: 0.25rem;
 }
 
-/* The chosen tool stays lit, like a pressed key. */
 .tool-button[aria-pressed="true"][b-2b8femogz6] {
     background-color: var(--color-parchment);
     border-color: var(--color-on-accent);
@@ -325,7 +319,6 @@ p[b-jeijyna0bg] {
     cursor: zoom-out;
 }
 
-/* While dragging, a finger moves the map, not the page. */
 .viewer-svg.tool-pan[b-2b8femogz6] {
     cursor: grab;
     touch-action: none;
@@ -364,7 +357,6 @@ p[b-jeijyna0bg] {
     transition: transform 0.4s ease;
 }
 
-/* A drag follows the pointer at once. */
 .camera.dragging[b-2b8femogz6] {
     transition: none;
 }
@@ -393,7 +385,6 @@ p[b-jeijyna0bg] {
     display: flex;
     flex-direction: column;
     gap: 1rem;
-    /* GamePage centers section content; the map should use the full width. */
     align-self: stretch;
 }
 
@@ -405,7 +396,6 @@ p[b-jeijyna0bg] {
     display: flex;
     flex-direction: column;
     gap: 0.75rem;
-    /* GamePage centers section content; the notes are left-aligned across the full width. */
     align-self: stretch;
 }
 
@@ -495,7 +485,6 @@ p[b-jeijyna0bg] {
     color: var(--color-text);
     font: inherit;
     cursor: pointer;
-    /* Quick taps on a phone must not zoom the page. */
     touch-action: manipulation;
 }
 
@@ -503,6 +492,9 @@ p[b-jeijyna0bg] {
     position: relative;
     display: block;
     width: 100%;
+    border: 1px solid rgba(0, 0, 0, 0.125);
+    border-radius: 0.25rem;
+    background-color: #fff;
 }
 
 .card img[b-v6pszafmzj] {
@@ -531,7 +523,6 @@ p[b-jeijyna0bg] {
     text-align: center;
 }
 /* /FoodChain/Components/FoodChainBoardTile.razor.rz.scp.css */
-/* Fills its grid cell; text sizes follow the tile's width (cqi), so small tiles on a phone stay readable. */
 .square[b-8edlpaiukc] {
   container-type: inline-size;
   width: 100%;
@@ -570,7 +561,6 @@ p[b-jeijyna0bg] {
     row-gap: 5px;
 }
 
-/* Columns shrink to fit the card instead of overflowing it; 96px is the largest tile. */
 .board-grid[b-7en6whflun] {
     display: grid;
     justify-content: center;
@@ -602,7 +592,6 @@ p[b-jeijyna0bg] {
     text-align: center;
 }
 
-/* Centered as a block, so the bullets stay in line. */
 .player-count-steps[b-7en6whflun] {
     margin: 0;
     padding-left: 1.25rem;
@@ -630,7 +619,6 @@ p[b-jeijyna0bg] {
     padding-left: 1.25rem;
 }
 
-/* Three cards side by side on a phone. */
 .achievements-grid[b-7en6whflun] {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(clamp(5.5rem, 27%, 9rem), 1fr));
@@ -663,9 +651,6 @@ p[b-jeijyna0bg] {
 
 
 /* /PuertoRico/Components/Building.razor.rz.scp.css */
-/* ===== Description, styled after the rulebook's parchment pages ===== */
-
-/* The panel itself is rendered by HelpTip, its content by this component. */
 .building[b-kzynrzicyq]  .building-rules {
     color: #3b2a18;
     font-family: Candara, Optima, 'Gill Sans', 'Trebuchet MS', sans-serif;
@@ -696,7 +681,6 @@ p[b-jeijyna0bg] {
     letter-spacing: 0.02em;
 }
 
-/* The rulebook prints the names of expansion I in green and of expansion II in red. */
 .building[b-kzynrzicyq]  .origin-newbuildings h4 {
     color: #3d6b1f;
 }
@@ -715,7 +699,6 @@ p[b-jeijyna0bg] {
     font-style: italic;
 }
 
-/* Like the rulebook's side column. */
 .building[b-kzynrzicyq]  .building-rules .summary {
     padding: 0.35rem 0.6rem;
     border-left: 3px solid #8b5e2e;
@@ -745,7 +728,7 @@ p[b-jeijyna0bg] {
     display: flex;
     flex-wrap: wrap;
     flex: 1;
-    gap: 10px 10px; /* gap between grid items */
+    gap: 10px 10px;
     justify-content: center;
     margin-top: 25px;
     margin-bottom: 25px;
@@ -809,12 +792,74 @@ p[b-jeijyna0bg] {
     font-size: 0.9rem;
     color: var(--color-text-muted);
 }
+/* /RandomTools/Pages/RandomTools.razor.rz.scp.css */
+.tool-heading[b-4ckdlp618u] {
+    margin: 0;
+    font-size: 1.5rem;
+}
+
+.next-tool[b-4ckdlp618u] {
+    width: 100%;
+    margin-top: var(--space-4);
+    padding-top: var(--space-5);
+    border-top: 1px solid var(--color-border);
+    text-align: center;
+}
+
+.number-form[b-4ckdlp618u] {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-3);
+}
+
+.range[b-4ckdlp618u] {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--space-4);
+}
+
+.range label[b-4ckdlp618u] {
+    display: flex;
+    align-items: center;
+    gap: var(--space-2);
+}
+
+.range-input[b-4ckdlp618u] {
+    width: 8rem;
+    text-align: center;
+}
+
+.range-error[b-4ckdlp618u] {
+    margin: 0;
+    color: var(--color-danger-hover);
+}
+
+.number-result[b-4ckdlp618u] {
+    text-align: center;
+}
+
+.number-result p[b-4ckdlp618u] {
+    margin: 0;
+}
+
+.drawn-number[b-4ckdlp618u] {
+    display: block;
+    color: var(--color-accent);
+    font-family: var(--font-heading);
+    font-size: 3rem;
+    line-height: 1.2;
+}
+
+.previous-numbers[b-4ckdlp618u] {
+    color: var(--color-text-muted);
+}
 /* /Shared/Components/AdvancedSettings.razor.rz.scp.css */
 .advanced-settings[b-9nf8z0v3sm] {
     align-self: stretch;
 }
 
-/* Block-level flex (button-primary is inline-flex), so auto margins can center it. */
 .advanced-settings summary[b-9nf8z0v3sm] {
     display: flex;
     width: fit-content;
@@ -828,7 +873,6 @@ p[b-jeijyna0bg] {
     display: none;
 }
 
-/* Open: stays in the pressed color, chevron points up. */
 .advanced-settings[open] summary[b-9nf8z0v3sm] {
     background-color: var(--button-active);
 }
@@ -1009,8 +1053,6 @@ form[b-7jcfl2kr6o] {
     pointer-events: none;
 }
 
-/* ===== Falling snow, behind the content ===== */
-
 .snowfall[b-kq3ao516u1] {
     position: fixed;
     inset: 0;
@@ -1036,16 +1078,12 @@ form[b-7jcfl2kr6o] {
     }
 }
 
-/* ===== Snow cap: scrolls away with the page ===== */
-
 .snow-cap[b-kq3ao516u1] {
     position: absolute;
     inset: 0 0 auto;
     height: 42px;
     background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='320' height='42'%3E%3Cdefs%3E%3Cpath id='s' d='M0 0H320V16C300 16 296 30 276 30S252 18 236 18 212 36 190 36 166 20 146 20 122 28 104 28 82 14 62 14 44 26 30 26 14 16 0 16Z'/%3E%3C/defs%3E%3Cuse href='%23s' y='4' fill='%239fb6cc'/%3E%3Cuse href='%23s' fill='%23eef4fb'/%3E%3C/svg%3E") repeat-x top center;
 }
-
-/* ===== Lights: always at the bottom of the window ===== */
 
 .lights[b-kq3ao516u1] {
     position: fixed;
@@ -1060,7 +1098,6 @@ form[b-7jcfl2kr6o] {
     inset: 0;
 }
 
-/* Wire, sockets and unlit bulbs. One tile holds four bulbs, 60px apart. */
 .wire[b-kq3ao516u1] {
     background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='240' height='48'%3E%3Cpath d='M0 6Q60 30 120 6Q180 30 240 6' fill='none' stroke='%233f6b4a' stroke-width='2'/%3E%3Cg fill='%233f6b4a'%3E%3Cpath d='M27 14h6v7h-6zM87 14h6v7h-6zM147 14h6v7h-6zM207 14h6v7h-6z'/%3E%3C/g%3E%3Cg fill='%2330251c'%3E%3Cellipse cx='30' cy='28' rx='5' ry='8'/%3E%3Cellipse cx='90' cy='28' rx='5' ry='8'/%3E%3Cellipse cx='150' cy='28' rx='5' ry='8'/%3E%3Cellipse cx='210' cy='28' rx='5' ry='8'/%3E%3C/g%3E%3C/svg%3E") repeat-x;
 }
@@ -1149,7 +1186,6 @@ form[b-7jcfl2kr6o] {
     border-radius: var(--radius);
 }
 
-/* Hide sections whose slot rendered nothing (no notes yet, nothing generated yet). */
 .game-section:empty[b-06y4b92r80] {
     display: none;
 }
@@ -1203,7 +1239,6 @@ form[b-7jcfl2kr6o] {
     text-align: left;
 }
 
-/* Not enough room below: open upwards. */
 .help-tip[data-placement="above"] .help-panel[b-ej9x61vzha] {
     top: auto;
     bottom: calc(100% - 0.5rem);
@@ -1219,7 +1254,6 @@ form[b-7jcfl2kr6o] {
     display: block;
 }
 
-/* Phones: a panel along the bottom of the screen, so it never runs off the side of a narrow screen. */
 @media (max-width: 600px) {
     .help-panel[b-ej9x61vzha],
     .help-tip[data-placement="above"] .help-panel[b-ej9x61vzha] {
@@ -1260,7 +1294,6 @@ form[b-7jcfl2kr6o] {
     transform: translateY(-2px);
 }
 
-/* Boxes differ in shape: each sits whole inside the same square, on the darker background. */
 .menu-card-image[b-ar31ib5bjz] {
     display: flex;
     align-items: center;
@@ -1322,14 +1355,12 @@ form[b-7jcfl2kr6o] {
     gap: var(--space-2);
 }
 
-/* The input and its buttons stretch to one height, so their edges line up. */
 .player-count[b-kpvzg4psgy] {
     display: inline-flex;
     align-items: stretch;
     gap: var(--space-2);
 }
 /* /Shared/Components/PlayerCountTable.razor.rz.scp.css */
-/* Scroll sideways instead of overflowing the page when the table is wider than the screen. */
 .player-count-table-scroll[b-ban8duxvc6] {
     max-width: 100%;
     overflow-x: auto;
@@ -1391,11 +1422,9 @@ form[b-7jcfl2kr6o] {
 }
 
 .seed-input[b-igr70ccjlu] {
-    /* Room for the longest seed: a monospace character is exactly 1ch, plus padding and border. */
     width: calc(var(--seed-chars) * 1ch + 2 * var(--space-3) + 2px);
     min-width: 0;
     text-align: center;
-    /* Monospace tells 0 from O; seeds are shown in capitals however they were typed (parsing ignores case). */
     font-family: var(--font-mono);
     text-transform: uppercase;
 }
@@ -1427,7 +1456,6 @@ form[b-7jcfl2kr6o] {
     gap: 0.5rem 1rem;
 }
 
-/* Monospace tells 0 from O, as in the seed field. */
 .seed-link strong[b-j6mv59mjdn] {
     font-family: var(--font-mono);
 }
@@ -1439,7 +1467,6 @@ form[b-7jcfl2kr6o] {
     min-height: 100vh;
 }
 
-/* Room for the snow cap and the lights of FestiveDecorations. */
 .content[b-wtudhdq7u5] {
     padding-top: 3.25rem;
     padding-bottom: 4.5rem;
@@ -1494,9 +1521,6 @@ form[b-7jcfl2kr6o] {
     object-fit: contain;
 }
 
-/* ===== Description, styled after the game box: a dark console with Mars rising behind it ===== */
-
-/* The panel itself is rendered by HelpTip, its content by this component. */
 .goal[b-13lglxv8r2]  .goal-panel {
     --mars: #e8743b;
     --mars-bright: #ffb07a;
@@ -1576,7 +1600,6 @@ form[b-7jcfl2kr6o] {
     font-size: 1.5rem;
 }
 
-/* Five in a row on a wide screen, two on a phone; an incomplete last row is centered. */
 .goals[b-gxwx331oda] {
     display: flex;
     flex-wrap: wrap;

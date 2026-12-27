@@ -1,12 +1,5 @@
-// What HelpTip.razor needs from the browser that CSS cannot do by itself.
-
 const margin = 8;
 
-/**
- * Places the description before it opens: below the content, or above it when there is more room there,
- * and moved sideways so it stays inside the window. Runs in the browser's own listeners, so the description
- * opens already in place. Phones use the panel along the bottom of the screen instead (see HelpTip.razor.css).
- */
 export function attach(target) {
     const place = () => {
         const tip = target.querySelector('.help-panel');
