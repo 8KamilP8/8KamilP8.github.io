@@ -630,6 +630,51 @@ p[b-jeijyna0bg] {
     gap: var(--space-3) var(--space-2);
     width: 100%;
 }
+/* /MageKnight/Pages/MageKnight.razor.rz.scp.css */
+.scenario-choices[b-44gwpeb6nn] {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    row-gap: var(--space-2);
+    width: 100%;
+    max-width: 30rem;
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+.scenario-choices legend[b-44gwpeb6nn] {
+    margin-bottom: var(--space-2);
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+.scenario-choices label[b-44gwpeb6nn] {
+    display: flex;
+    align-items: baseline;
+    gap: var(--space-2);
+}
+
+.scenario-limits[b-44gwpeb6nn] {
+    color: var(--color-text-muted);
+    font-size: 0.9rem;
+}
+
+.scenario-name[b-44gwpeb6nn] {
+    margin: var(--space-3) 0 0;
+    text-align: center;
+}
+
+.scenario-facts[b-44gwpeb6nn] {
+    margin: 0;
+    padding-left: 1.25rem;
+}
+
+.no-scenario[b-44gwpeb6nn] {
+    max-width: 65ch;
+    margin: 0;
+    text-align: center;
+}
 /* /Neuroshima/Pages/Neuroshima.razor.rz.scp.css */
 .fractions-container[b-x9x938gq3k] {
     display: flex;
