@@ -699,7 +699,62 @@ p[b-jeijyna0bg] {
     margin: 1em;
 }
 
+.too-few-fractions[b-x9x938gq3k] {
+    max-width: 65ch;
+    margin: 0;
+    text-align: center;
+}
 
+.turn-order-heading[b-x9x938gq3k] {
+    margin: var(--space-3) 0 0;
+}
+
+.turn-order[b-x9x938gq3k] {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--space-3);
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.turn[b-x9x938gq3k] {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 9rem;
+    padding: var(--space-2);
+    border: 1px solid var(--color-border);
+    text-align: center;
+}
+
+.turn-position[b-x9x938gq3k] {
+    align-self: stretch;
+    margin-bottom: var(--space-2);
+    background-color: var(--color-accent-active);
+    color: var(--color-on-accent);
+    font-size: 1.25rem;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+.turn-img[b-x9x938gq3k] {
+    width: 100%;
+    aspect-ratio: 229 / 300;
+    object-fit: cover;
+    margin-bottom: var(--space-2);
+}
+
+.turn-player[b-x9x938gq3k] {
+    max-width: 100%;
+    overflow-wrap: anywhere;
+}
+
+.turn-fraction[b-x9x938gq3k] {
+    color: var(--color-text-muted);
+}
 /* /PuertoRico/Components/Building.razor.rz.scp.css */
 .building[b-kzynrzicyq]  .building-rules {
     color: #3b2a18;
@@ -1456,6 +1511,49 @@ form[b-7jcfl2kr6o] {
         padding: 0.3em 0.5em;
     }
 }
+/* /Shared/Components/SearchBar.razor.rz.scp.css */
+.search-bar[b-oxecxrz933] {
+    position: relative;
+    width: 100%;
+    max-width: 28rem;
+}
+
+.search-icon[b-oxecxrz933] {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    left: var(--space-3);
+    display: flex;
+    align-items: center;
+    color: var(--color-text-muted);
+    pointer-events: none;
+}
+
+.search-input[b-oxecxrz933] {
+    width: 100%;
+    min-height: 2.75rem;
+    padding-inline: 2.75rem;
+}
+
+.clear-button[b-oxecxrz933] {
+    position: absolute;
+    top: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 2.75rem;
+    padding: 0;
+    border: 0;
+    background: none;
+    color: var(--color-text-muted);
+    cursor: pointer;
+}
+
+.clear-button:hover[b-oxecxrz933] {
+    color: var(--color-accent-hover);
+}
 /* /Shared/Components/SeedInput.razor.rz.scp.css */
 .seed-field[b-igr70ccjlu] {
     display: flex;
@@ -1537,6 +1635,18 @@ form[b-7jcfl2kr6o] {
 .logo[b-na4t56zmt9] {
     width: 128px;
     height: 128px;
+}
+
+.search[b-na4t56zmt9] {
+    display: flex;
+    justify-content: center;
+    margin-top: var(--space-5);
+}
+
+.nothing-found[b-na4t56zmt9] {
+    margin: var(--space-5) 0 0;
+    text-align: center;
+    overflow-wrap: anywhere;
 }
 
 .game-grid[b-na4t56zmt9] {
