@@ -881,6 +881,62 @@ p[b-jeijyna0bg] {
     gap: var(--space-3);
     width: 100%;
 }
+/* /MageKnight/Components/ScenarioGuideDetails.razor.rz.scp.css */
+.scenario-guide[b-g8zxq26aa3] {
+    width: 100%;
+    max-width: 65ch;
+}
+
+.scenario-guide h3[b-g8zxq26aa3] {
+    margin: var(--space-3) 0 var(--space-2);
+}
+
+.scenario-guide ul[b-g8zxq26aa3] {
+    margin: 0;
+    padding-left: 1.25rem;
+}
+
+.scenario-guide li + li[b-g8zxq26aa3] {
+    margin-top: var(--space-2);
+}
+/* /MageKnight/Components/StandardSetup.razor.rz.scp.css */
+.standard-setup[b-yd5myyp9ct] {
+    width: 100%;
+    max-width: 65ch;
+}
+
+.standard-setup summary[b-yd5myyp9ct] {
+    display: flex;
+    width: fit-content;
+    margin: 0 auto var(--space-2);
+    list-style: none;
+    cursor: pointer;
+}
+
+.standard-setup summary[b-yd5myyp9ct]::-webkit-details-marker {
+    display: none;
+}
+
+.state-icon[b-yd5myyp9ct] {
+    display: inline-flex;
+}
+
+.standard-setup[open] .state-icon[b-yd5myyp9ct] {
+    transform: rotate(180deg);
+}
+
+.standard-setup h3[b-yd5myyp9ct] {
+    margin: var(--space-3) 0 var(--space-2);
+}
+
+.standard-setup ul[b-yd5myyp9ct] {
+    margin: 0;
+    padding-left: 1.25rem;
+}
+
+.standard-setup li + li[b-yd5myyp9ct] {
+    margin-top: var(--space-2);
+}
 /* /MageKnight/Pages/MageKnight.razor.rz.scp.css */
 .scenario-choices[b-44gwpeb6nn] {
     display: flex;
@@ -1403,6 +1459,12 @@ form[b-7jcfl2kr6o] {
 .container-results[b-637020ioco] {
   margin-top: 1em;
   margin-bottom: 1em;
+}
+
+.assignment-image[b-637020ioco] {
+  height: 4.5rem;
+  margin: 0.25em 0 0.25em 0.5em;
+  vertical-align: middle;
 }
 /* /Shared/Components/FestiveDecorations.razor.rz.scp.css */
 .festive[b-kq3ao516u1] {
