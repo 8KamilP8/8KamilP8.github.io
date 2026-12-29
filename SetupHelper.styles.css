@@ -1386,12 +1386,27 @@ p[b-jeijyna0bg] {
     margin-bottom: var(--space-1);
 }
 
+.player[b-lqx37raytc] {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-1);
+    max-width: 100%;
+    vertical-align: middle;
+}
+
 .swatch[b-lqx37raytc] {
-    display: inline-block;
+    flex: none;
     width: 1.25rem;
     height: 1.25rem;
     border: 1px solid var(--color-text);
-    vertical-align: -0.25rem;
+}
+
+.assignment-image[b-lqx37raytc] {
+    flex: none;
+    width: 6rem;
+    height: 6rem;
+    margin-right: var(--space-1);
+    border-radius: var(--radius);
 }
 /* /Shared/Components/DrawFirstColorResult.razor.rz.scp.css */
 .first-color[b-l72bqzjv16] {
