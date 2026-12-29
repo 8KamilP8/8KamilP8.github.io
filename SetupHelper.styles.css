@@ -982,6 +982,139 @@ p[b-jeijyna0bg] {
     margin: 0;
     text-align: center;
 }
+/* /MassiveDarkness/Components/MissionDetails.razor.rz.scp.css */
+.mission-name[b-ijth5sn53k] {
+    margin: var(--space-3) 0 0;
+    text-align: center;
+}
+
+.mission-details[b-ijth5sn53k] {
+    max-width: 65ch;
+}
+
+.mission-details p[b-ijth5sn53k] {
+    margin: 0 0 var(--space-2);
+}
+
+.mission-details ul[b-ijth5sn53k] {
+    margin: 0 0 var(--space-2);
+    padding-left: 1.25rem;
+}
+
+.mission-images[b-ijth5sn53k] {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    gap: var(--space-5);
+    width: 100%;
+}
+
+.mission-map[b-ijth5sn53k] {
+    width: auto;
+    max-width: min(100%, 37rem);
+    max-height: 56rem;
+}
+
+.mission-legend[b-ijth5sn53k] {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-3);
+    width: 22rem;
+    max-width: 100%;
+}
+
+.mission-legend p[b-ijth5sn53k] {
+    margin: 0;
+}
+
+.tile-layout[b-ijth5sn53k] {
+    max-width: 9rem;
+    border-radius: var(--radius);
+}
+
+.tokens[b-ijth5sn53k] {
+    width: 100%;
+    border-radius: var(--radius);
+}
+/* /MassiveDarkness/Components/StandardSetup.razor.rz.scp.css */
+.standard-setup[b-ctinslcxpg] {
+    width: 100%;
+    max-width: 50rem;
+}
+
+.standard-setup summary[b-ctinslcxpg] {
+    display: flex;
+    width: fit-content;
+    margin: 0 auto;
+    list-style: none;
+    cursor: pointer;
+}
+
+.standard-setup summary[b-ctinslcxpg]::-webkit-details-marker {
+    display: none;
+}
+
+.state-icon[b-ctinslcxpg] {
+    display: inline-flex;
+}
+
+.standard-setup[open] .state-icon[b-ctinslcxpg] {
+    transform: rotate(180deg);
+}
+
+.standard-setup h2[b-ctinslcxpg] {
+    margin: var(--space-5) 0 var(--space-3);
+}
+
+.standard-setup img[b-ctinslcxpg] {
+    width: 100%;
+    border-radius: var(--radius);
+}
+
+.standard-setup ol[b-ctinslcxpg] {
+    margin: var(--space-3) 0 0;
+    padding-left: 1.75rem;
+}
+
+.standard-setup ul[b-ctinslcxpg] {
+    padding-left: 1.25rem;
+}
+
+.standard-setup li + li[b-ctinslcxpg] {
+    margin-top: var(--space-2);
+}
+/* /MassiveDarkness/Pages/MassiveDarkness.razor.rz.scp.css */
+.mission-choices[b-7eai8ttcna] {
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    row-gap: var(--space-2);
+    width: 100%;
+    max-width: 30rem;
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+.mission-choices legend[b-7eai8ttcna] {
+    margin-bottom: var(--space-2);
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+.mission-choices label[b-7eai8ttcna] {
+    display: flex;
+    align-items: baseline;
+    gap: var(--space-2);
+}
+
+.no-mission[b-7eai8ttcna] {
+    max-width: 65ch;
+    margin: 0;
+    text-align: center;
+}
 /* /Neuroshima/Pages/Neuroshima.razor.rz.scp.css */
 .fractions-container[b-x9x938gq3k] {
     display: flex;
