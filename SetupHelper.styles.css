@@ -2086,12 +2086,53 @@ form[b-7jcfl2kr6o] {
 .page[b-wtudhdq7u5] {
     position: relative;
     isolation: isolate;
+    display: flex;
+    flex-direction: column;
     min-height: 100vh;
+    /* Keeps the footer above the string of lights fixed to the bottom of the window. */
+    padding-bottom: 4.5rem;
+    box-sizing: border-box;
 }
 
 .content[b-wtudhdq7u5] {
     padding-top: 3.25rem;
-    padding-bottom: 4.5rem;
+    padding-bottom: var(--space-6);
+}
+
+main[b-wtudhdq7u5] {
+    flex: 1;
+    min-width: 0;
+}
+/* /Shared/Layout/SiteFooter.razor.rz.scp.css */
+.site-footer[b-lurhamfrfd] {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-2);
+    max-width: 64rem;
+    margin: 0 auto;
+    padding: var(--space-4) var(--space-5) 0;
+    border-top: 1px solid var(--color-border);
+    color: var(--color-text-muted);
+    font-size: 0.85rem;
+    text-align: center;
+}
+
+.site-footer p[b-lurhamfrfd] {
+    margin: 0;
+}
+
+.site-footer-links[b-lurhamfrfd] {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--space-2) var(--space-5);
+}
+
+@media print {
+    .site-footer[b-lurhamfrfd] {
+        display: none;
+    }
 }
 /* /Shared/Pages/Home.razor.rz.scp.css */
 .home-header[b-na4t56zmt9] {
@@ -2142,6 +2183,58 @@ form[b-7jcfl2kr6o] {
         gap: var(--space-3);
         margin-top: var(--space-5);
     }
+}
+/* /Shared/Pages/LegalInformation.razor.rz.scp.css */
+.legal[b-26gi7mlgjf] {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-5);
+    max-width: 48rem;
+    margin: 0 auto;
+    overflow-wrap: break-word;
+}
+
+.legal h1[b-26gi7mlgjf] {
+    margin: 0;
+    text-align: center;
+}
+
+.legal h2[b-26gi7mlgjf] {
+    margin: 0 0 var(--space-2);
+    font-size: 1.25rem;
+}
+
+.legal p:last-child[b-26gi7mlgjf] {
+    margin-bottom: 0;
+}
+
+.home-link[b-26gi7mlgjf] {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--space-1);
+    align-self: flex-start;
+    padding: var(--space-2) 0;
+    text-decoration: none;
+}
+
+.home-link:hover[b-26gi7mlgjf] {
+    text-decoration: underline;
+}
+
+.publishers[b-26gi7mlgjf] {
+    overflow-x: auto;
+}
+
+.publishers table[b-26gi7mlgjf] {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.publishers th[b-26gi7mlgjf],
+.publishers td[b-26gi7mlgjf] {
+    padding: var(--space-2);
+    border-bottom: 1px solid var(--color-border);
+    text-align: left;
 }
 /* /TerraformacjaMarsa/Components/GoalTile.razor.rz.scp.css */
 .goal[b-13lglxv8r2] {
