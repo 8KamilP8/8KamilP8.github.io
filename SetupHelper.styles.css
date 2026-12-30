@@ -555,6 +555,14 @@ p[b-jeijyna0bg] {
   line-height: 1;
 }
 /* /FoodChain/Pages/FoodChain.razor.rz.scp.css */
+.setup-controls[b-7en6whflun] {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-2);
+    width: 100%;
+}
+
 .advanced-heading[b-7en6whflun] {
     margin: 0;
 }
@@ -2015,22 +2023,22 @@ form[b-7jcfl2kr6o] {
 .clear-button:hover[b-oxecxrz933] {
     color: var(--color-accent-hover);
 }
-/* /Shared/Components/SeedInput.razor.rz.scp.css */
-.seed-field[b-igr70ccjlu] {
+/* /Shared/Components/SetupComponent.razor.rz.scp.css */
+.seed-field[b-t038teue4g] {
     display: flex;
     flex-direction: column;
     align-items: center;
     gap: var(--space-1);
 }
 
-.seed-row[b-igr70ccjlu] {
+.seed-row[b-t038teue4g] {
     display: flex;
     align-items: center;
     gap: var(--space-2);
     max-width: 100%;
 }
 
-.seed-input[b-igr70ccjlu] {
+.seed-input[b-t038teue4g] {
     width: calc(var(--seed-chars) * 1ch + 2 * var(--space-3) + 2px);
     min-width: 0;
     text-align: center;
@@ -2038,35 +2046,40 @@ form[b-7jcfl2kr6o] {
     text-transform: uppercase;
 }
 
-.seed-input[b-igr70ccjlu]::placeholder {
+.seed-input[b-t038teue4g]::placeholder {
     text-transform: none;
 }
 
-.seed-input:focus-visible[b-igr70ccjlu] {
+.seed-input:focus-visible[b-t038teue4g] {
     border-color: var(--color-accent);
 }
 
-.seed-input.invalid[b-igr70ccjlu] {
+.seed-input.invalid[b-t038teue4g] {
     border-color: var(--color-danger-hover);
 }
 
-.seed-error[b-igr70ccjlu] {
+.seed-error[b-t038teue4g] {
     max-width: 20rem;
     color: var(--color-danger-hover);
     font-size: 0.85rem;
     text-align: center;
 }
-/* /Shared/Components/SeedLink.razor.rz.scp.css */
-.seed-link[b-j6mv59mjdn] {
+
+.drawn-seed[b-t038teue4g] {
     display: flex;
     flex-wrap: wrap;
     align-items: center;
     justify-content: center;
-    gap: 0.5rem 1rem;
+    gap: var(--space-2) var(--space-4);
 }
 
-.seed-link strong[b-j6mv59mjdn] {
+.drawn-seed strong[b-t038teue4g] {
     font-family: var(--font-mono);
+}
+
+.setup-button[b-t038teue4g]  .icon {
+    width: 1.75em;
+    height: 1.75em;
 }
 /* /Shared/Layout/MainLayout.razor.rz.scp.css */
 /* Own stacking context, so the falling snow (z-index: -1) sits above the page background but behind the content. */
