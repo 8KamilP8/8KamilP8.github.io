@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>SetupHelper</title>
     <base href="/" />
-    <link rel="stylesheet" href="css/bootstrap/bootstrap.min.css" />
+    <link rel="stylesheet" href="css/bootstrap/bootstrap-reboot.min.css" />
     <link rel="stylesheet" href="css/app.css" />
     <link rel="icon" type="image/png" href="favicon.png" />
     <link href="SetupHelper.styles.css" rel="stylesheet" />
@@ -14,17 +14,17 @@
 
 <body>
     <div id="app">
-        <svg class="loading-progress">
-            <circle r="40%" cx="50%" cy="50%" />
-            <circle r="40%" cx="50%" cy="50%" />
-        </svg>
+        <div class="loading-dice" aria-hidden="true">
+            <div class="loading-die"><div class="loading-die-cube"><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+            <div class="loading-die"><div class="loading-die-cube"><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+        </div>
         <div class="loading-progress-text"></div>
     </div>
 
     <div id="blazor-error-ui">
         An unhandled error has occurred.
         <a href="" class="reload">Reload</a>
-        <a class="dismiss">🗙</a>
+        <a class="dismiss" aria-label="Zamknij"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18" /></svg></a>
     </div>
     <script src="_framework/blazor.webassembly.js"></script>
 </body>
