@@ -670,14 +670,8 @@ p[b-jeijyna0bg] {
     overflow-wrap: anywhere;
 }
 
-.house-name[b-6y7infcr7q],
-.components-note[b-6y7infcr7q] {
+.house-name[b-6y7infcr7q] {
     color: var(--color-text-muted);
-}
-
-.components-note[b-6y7infcr7q] {
-    margin: 0 0 var(--space-2);
-    font-size: 0.875rem;
 }
 
 .areas[b-6y7infcr7q] {
@@ -845,9 +839,10 @@ p[b-jeijyna0bg] {
 /* /Got/Pages/Got.razor.rz.scp.css */
 .versions[b-abo4tza68k] {
     display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
+    flex-direction: column;
     gap: var(--space-2);
+    width: 100%;
+    max-width: 30rem;
     margin: 0 0 var(--space-3);
     padding: 0;
     border: 0;
@@ -875,6 +870,8 @@ p[b-jeijyna0bg] {
 }
 
 .version-players[b-abo4tza68k] {
+    flex-shrink: 0;
+    margin-left: auto;
     color: var(--color-text-muted);
 }
 
@@ -945,6 +942,61 @@ p[b-jeijyna0bg] {
 .standard-setup li + li[b-yd5myyp9ct] {
     margin-top: var(--space-2);
 }
+/* /MageKnight/Components/TagSelection.razor.rz.scp.css */
+.tag-selection[b-us2gz3bs1v] {
+    width: 100%;
+    max-width: 30rem;
+    margin: 0;
+    padding: 0;
+    border: 0;
+}
+
+.tag-selection legend[b-us2gz3bs1v] {
+    margin-bottom: var(--space-2);
+    font-size: 1.1rem;
+    font-weight: 700;
+}
+
+.tags[b-us2gz3bs1v] {
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--space-2);
+}
+
+.tag[b-us2gz3bs1v] {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    min-height: 2.75rem;
+    padding: 0 var(--space-3);
+    border: 1px solid var(--color-border);
+    background-color: var(--color-surface-raised);
+    cursor: pointer;
+}
+
+.tag:hover[b-us2gz3bs1v] {
+    border-color: var(--color-accent);
+}
+
+.tag:has(input:checked)[b-us2gz3bs1v] {
+    border-color: var(--color-accent-active);
+    background-color: var(--color-accent);
+    color: var(--color-on-accent);
+    font-weight: 600;
+}
+
+.tag:has(input:focus-visible)[b-us2gz3bs1v] {
+    outline: 2px solid var(--color-focus);
+    outline-offset: 2px;
+}
+
+.tag input[b-us2gz3bs1v] {
+    position: absolute;
+    inset: 0;
+    margin: 0;
+    opacity: 0;
+    cursor: pointer;
+}
 /* /MageKnight/Pages/MageKnight.razor.rz.scp.css */
 .scenario-choices[b-44gwpeb6nn] {
     display: flex;
@@ -973,6 +1025,16 @@ p[b-jeijyna0bg] {
 .scenario-limits[b-44gwpeb6nn] {
     color: var(--color-text-muted);
     font-size: 0.9rem;
+}
+
+.virtual-player[b-44gwpeb6nn] {
+    margin: 0;
+}
+
+.virtual-player-image[b-44gwpeb6nn] {
+    height: 4.5rem;
+    margin-left: var(--space-2);
+    vertical-align: middle;
 }
 
 .scenario-name[b-44gwpeb6nn] {

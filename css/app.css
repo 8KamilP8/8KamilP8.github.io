@@ -128,7 +128,26 @@ input[type=checkbox]:checked {
 }
 
 input[type=radio] {
-    accent-color: var(--color-accent);
+    appearance: none;
+    flex: none;
+    width: 1rem;
+    height: 1rem;
+    margin: 0;
+    padding: 2px;
+    vertical-align: -0.15em;
+    border: 1px solid var(--color-text-muted);
+    border-radius: 50%;
+    background-clip: content-box;
+    cursor: pointer;
+}
+
+input[type=radio]:hover {
+    border-color: var(--color-accent);
+}
+
+input[type=radio]:checked {
+    border-color: var(--color-accent);
+    background-color: var(--color-accent);
 }
 
 :where(label:has(> input[type=checkbox])) {
