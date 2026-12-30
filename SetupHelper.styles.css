@@ -1458,6 +1458,20 @@ p[b-jeijyna0bg] {
         transition: none;
     }
 }
+/* /Shared/Components/CountInput.razor.rz.scp.css */
+.count-label[b-hhc3713snv] {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-2);
+}
+
+.count[b-hhc3713snv] {
+    display: inline-flex;
+    align-items: stretch;
+    gap: var(--space-2);
+}
 /* /Shared/Components/DrawColors.razor.rz.scp.css */
 .draw-colors[b-apqm3nmkdi] {
     display: flex;
@@ -1919,20 +1933,6 @@ form[b-7jcfl2kr6o] {
     .menu-card:focus-visible[b-ar31ib5bjz] {
         transform: none;
     }
-}
-/* /Shared/Components/PlayerCountInput.razor.rz.scp.css */
-.player-count-label[b-kpvzg4psgy] {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: center;
-    gap: var(--space-2);
-}
-
-.player-count[b-kpvzg4psgy] {
-    display: inline-flex;
-    align-items: stretch;
-    gap: var(--space-2);
 }
 /* /Shared/Components/PlayerCountTable.razor.rz.scp.css */
 .player-count-table-scroll[b-ban8duxvc6] {
