@@ -670,14 +670,8 @@ p[b-jeijyna0bg] {
     overflow-wrap: anywhere;
 }
 
-.house-name[b-6y7infcr7q],
-.components-note[b-6y7infcr7q] {
+.house-name[b-6y7infcr7q] {
     color: var(--color-text-muted);
-}
-
-.components-note[b-6y7infcr7q] {
-    margin: 0 0 var(--space-2);
-    font-size: 0.875rem;
 }
 
 .areas[b-6y7infcr7q] {
@@ -845,9 +839,10 @@ p[b-jeijyna0bg] {
 /* /Got/Pages/Got.razor.rz.scp.css */
 .versions[b-abo4tza68k] {
     display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
+    flex-direction: column;
     gap: var(--space-2);
+    width: 100%;
+    max-width: 30rem;
     margin: 0 0 var(--space-3);
     padding: 0;
     border: 0;
@@ -875,6 +870,8 @@ p[b-jeijyna0bg] {
 }
 
 .version-players[b-abo4tza68k] {
+    flex-shrink: 0;
+    margin-left: auto;
     color: var(--color-text-muted);
 }
 
@@ -1523,6 +1520,16 @@ p[b-jeijyna0bg] {
         transition: none;
     }
 }
+/* /Shared/Components/ColorPawn.razor.rz.scp.css */
+.color-pawn[b-t4zzipwagp] {
+    flex: none;
+    width: 1.75rem;
+    height: 1.75rem;
+    stroke: var(--color-text);
+    stroke-width: 1.25;
+    stroke-linejoin: round;
+    vertical-align: middle;
+}
 /* /Shared/Components/CountInput.razor.rz.scp.css */
 .count-label[b-hhc3713snv] {
     display: flex;
@@ -1579,12 +1586,6 @@ p[b-jeijyna0bg] {
     border-color: var(--color-accent);
 }
 
-.swatch[b-apqm3nmkdi] {
-    width: 1.5rem;
-    height: 1.5rem;
-    border: 1px solid var(--color-text);
-}
-
 .player-count[b-apqm3nmkdi] {
     margin: 0;
     text-align: center;
@@ -1614,13 +1615,6 @@ p[b-jeijyna0bg] {
     vertical-align: middle;
 }
 
-.swatch[b-lqx37raytc] {
-    flex: none;
-    width: 1.25rem;
-    height: 1.25rem;
-    border: 1px solid var(--color-text);
-}
-
 .assignment-image[b-lqx37raytc] {
     flex: none;
     width: 6rem;
@@ -1631,14 +1625,6 @@ p[b-jeijyna0bg] {
 /* /Shared/Components/DrawFirstColorResult.razor.rz.scp.css */
 .first-color[b-l72bqzjv16] {
     margin: 0;
-}
-
-.swatch[b-l72bqzjv16] {
-    display: inline-block;
-    width: 1.25rem;
-    height: 1.25rem;
-    border: 1px solid var(--color-text);
-    vertical-align: -0.25rem;
 }
 /* /Shared/Components/DrawFirstPlayer.razor.rz.scp.css */
 .draw-first-player[b-hpsrk3jgt8] {
@@ -2433,4 +2419,264 @@ main[b-wtudhdq7u5] {
     color: var(--color-text-muted);
     font-size: 0.9rem;
     text-align: center;
+}
+/* /WielkiPolow/Components/Fish.razor.rz.scp.css */
+.fish[b-uw93ufg7l6] {
+    flex: none;
+    width: 3.5rem;
+    height: auto;
+}
+
+.swims-right[b-uw93ufg7l6] {
+    transform: scaleX(-1);
+}
+
+.line[b-uw93ufg7l6] {
+    fill: none;
+    stroke: #6e5b45;
+    stroke-width: 1.2;
+}
+
+.body[b-uw93ufg7l6] {
+    fill: #a9b07a;
+}
+
+.back[b-uw93ufg7l6],
+.fin[b-uw93ufg7l6] {
+    fill: #5f7043;
+}
+
+.stripe[b-uw93ufg7l6] {
+    fill: #cf7a5c;
+}
+
+.spot[b-uw93ufg7l6],
+.eye[b-uw93ufg7l6] {
+    fill: #2b2118;
+}
+/* /WielkiPolow/Components/RulesTip.razor.rz.scp.css */
+.rules-tip[b-ljq74d0y05]  .rules-panel {
+    width: min(22rem, 90vw);
+    padding: 0 1.25rem 1.75rem;
+    border: 2px solid #6e5b45;
+    border-radius: 0.75rem;
+    background-color: #e3cba3;
+    background-image:
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 16'%3E%3Cpath d='M0 6Q12 -2 24 6T48 6V16H0Z' fill='%237fa08f'/%3E%3Cpath d='M0 11Q12 4 24 11T48 11V16H0Z' fill='%233f6658'/%3E%3C/svg%3E"),
+        radial-gradient(ellipse at 50% 35%, rgb(255 246 222 / 65%), transparent 70%);
+    background-repeat: repeat-x, no-repeat;
+    background-position: left bottom, center;
+    background-size: 3rem 1rem, 100% 100%;
+    box-shadow: 0 0.5rem 1.5rem rgb(0 0 0 / 60%);
+    color: #2b2118;
+    font-size: 0.95rem;
+    line-height: 1.45;
+}
+
+.heading[b-ljq74d0y05] {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: var(--space-3);
+    padding-bottom: var(--space-1);
+    border-bottom: 1px solid #a98b62;
+    font-family: var(--font-heading);
+    font-size: 1.15rem;
+    line-height: 1.3;
+}
+
+.rules-tip p[b-ljq74d0y05] {
+    margin: var(--space-2) 0 0;
+}
+
+@media (max-width: 600px) {
+    .rules-tip[b-ljq74d0y05]  .rules-panel {
+        width: auto;
+    }
+}
+/* /WielkiPolow/Components/StoneCardsFaq.razor.rz.scp.css */
+.faq[b-uf6swbh11i] {
+    width: 100%;
+}
+
+.faq summary[b-uf6swbh11i] {
+    display: flex;
+    width: fit-content;
+    margin: 0 auto;
+    list-style: none;
+    cursor: pointer;
+}
+
+.faq summary[b-uf6swbh11i]::-webkit-details-marker {
+    display: none;
+}
+
+.state-icon[b-uf6swbh11i] {
+    display: inline-flex;
+}
+
+.faq[open] .state-icon[b-uf6swbh11i] {
+    transform: rotate(180deg);
+}
+
+.faq h2[b-uf6swbh11i] {
+    margin: var(--space-5) 0 var(--space-2);
+    font-size: 1.25rem;
+}
+
+.faq p[b-uf6swbh11i] {
+    margin: 0;
+}
+
+.cards[b-uf6swbh11i] {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr));
+    gap: var(--space-4);
+    margin: var(--space-3) 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.cards li[b-uf6swbh11i] {
+    padding: var(--space-3);
+    border: 1px solid var(--color-border);
+    background-color: var(--color-surface-raised);
+}
+
+.cards img[b-uf6swbh11i] {
+    display: block;
+    width: 100%;
+    aspect-ratio: 20 / 13;
+    margin-bottom: var(--space-2);
+}
+
+.faq .source[b-uf6swbh11i] {
+    margin-top: var(--space-4);
+    color: var(--color-text-muted);
+}
+/* /WielkiPolow/Components/TileCard.razor.rz.scp.css */
+.tile-card[b-kna0ornwvk] {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-1);
+}
+
+.tile-card[b-kna0ornwvk]  .rules-tip {
+    width: 100%;
+}
+
+.tile-face[b-kna0ornwvk] {
+    display: block;
+    width: 100%;
+    aspect-ratio: 10 / 23;
+    object-fit: contain;
+}
+
+.flip[b-kna0ornwvk] {
+    width: 100%;
+    padding-inline: var(--space-1);
+}
+
+@media (min-width: 601px) {
+    /* Beside the tile, because below it the panel would cover the flip button. */
+    .tile-card[b-kna0ornwvk]  .help-tip .help-panel.rules-panel {
+        top: 10%;
+        bottom: auto;
+        left: 100%;
+        transform: none;
+        width: min(22rem, 37vw);
+        max-height: none;
+        /* Lets the pointer reach the neighbouring tile that the panel covers. */
+        pointer-events: none;
+    }
+
+    .tile-card:nth-child(n + 4)[b-kna0ornwvk]  .help-tip .help-panel.rules-panel {
+        right: 100%;
+        left: auto;
+    }
+}
+
+@media (max-width: 600px) {
+    .tile-card[b-kna0ornwvk] {
+        width: min(9rem, calc(50% - var(--space-3)));
+    }
+}
+/* /WielkiPolow/Pages/WielkiPolow.razor.rz.scp.css */
+h2[b-6uvwnu6tpa] {
+    margin: var(--space-3) 0 0;
+    font-size: 1.5rem;
+    text-align: center;
+}
+
+.fish-heading[b-6uvwnu6tpa] {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: var(--space-3);
+}
+
+.advanced-heading[b-6uvwnu6tpa],
+.too-few-tiles[b-6uvwnu6tpa] {
+    margin: 0;
+}
+
+.tile-checklist[b-6uvwnu6tpa] {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: var(--space-2) var(--space-4);
+}
+
+.boards[b-6uvwnu6tpa] {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+    gap: var(--space-4);
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.boards li[b-6uvwnu6tpa] {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--space-1);
+}
+
+.board[b-6uvwnu6tpa] {
+    width: 100%;
+    max-width: 30rem;
+    height: auto;
+}
+
+.achievements[b-6uvwnu6tpa] {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: var(--space-1);
+    width: 100%;
+    max-width: 30rem;
+}
+
+.achievement[b-6uvwnu6tpa] {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.tiles[b-6uvwnu6tpa] {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 11rem));
+    justify-content: center;
+    gap: var(--space-3);
+    width: 100%;
+}
+
+@media (max-width: 600px) {
+    .tiles[b-6uvwnu6tpa] {
+        display: flex;
+        flex-wrap: wrap;
+    }
 }
